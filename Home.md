@@ -14,17 +14,3 @@ The rezAWARE tools and processes will support an organization to mature from des
 
 Each of them is an independent component with a set of domain and sector-specific modules and common utility libraries. Additionally, each core component offers a set of notebooks with sample_data to understand the functions and pipelines offered through them. 
 
-## WRANGLER
-Wrangler has ___five___ key classes and affiliated methods:
-1. Import
-1. Stats
-1. Clean
-1. Enrich
-1. Export
-
-## Notebooks
-The notebooks are templates that can be extended for any use case. Each notebook is designed to be used with the wrangler package classes.
-
-## Sample data
-The sample_data folder contains data that wa tried with the template notebooks
-
