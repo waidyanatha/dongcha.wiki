@@ -1,4 +1,4 @@
-# INTRODUCTION
+# What is rezAWARE?
 
 ___rezAWARE___ is a [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness) platform - developed on the principles of perceiving the data, and comprehending the information to make sense for projecting the future status. For such the rezAWARE platform support analytics:
 * _Descriptive_ - what is happening?
