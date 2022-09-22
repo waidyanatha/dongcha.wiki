@@ -1,1 +1,1 @@
-Welcome to the rezgate wiki!
+# rezAWARE Developer Zone
