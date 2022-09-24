@@ -14,7 +14,7 @@ The order of preference for assigning the<br>
 > `self.logPath = kwargs['LOGS_PATH']` <br>
 `else:` <br>
 > `''' next try app.cfg, if defined'''` <br>
-> `try:` <br>'
+> `try:` <br>
 >> `self.logPath = os.path.join(self.rootDir,config.get('LOGGING','LOGPATH'))`<br>
 > `except:`<br>
 >> `pass`<br>
