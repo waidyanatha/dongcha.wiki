@@ -7,8 +7,8 @@ The developer should exercise three options for setting environment variables in
 1. Defining in `apps.cfg` in the section `[LOGGER]` with two variables `logPath = logs/modules/ota/` and `logFile = app.log`
 
 The order of preference for assigning the<br> 
-        `''' set default logs path '''<br>
-        self.logPath = os.path.join(self.rootDir,__logs_path__)<br>
+        `''' set default logs path '''`<br>
+        `self.logPath = os.path.join(self.rootDir,__logs_path__)`<br>
         ''' try kwargs, replace logs path if defined '''<br>
         `if "LOGS_PATH" in kwargs.keys():<br>
             self.logPath = kwargs['LOGS_PATH']<br>
