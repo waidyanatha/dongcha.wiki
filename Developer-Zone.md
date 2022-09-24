@@ -10,8 +10,8 @@ The order of preference for assigning the<br>
 `''' set default logs path '''` <br>
 `self.logPath = os.path.join(self.rootDir,__logs_path__)` <br>
 `''' try kwargs, replace logs path if defined '''` <br>
-`if "LOGS_PATH" in kwargs.keys():` <br>
-&nbsp;&nbsp;&nbsp;`self.logPath = kwargs['LOGS_PATH']` <br>
+`if "LOGS_PATH" in kwargs.keys():` <be>
+>>> `self.logPath = kwargs['LOGS_PATH']` <br>
 `else:` <br>
 &nbsp;&nbsp;&nbsp;`''' next try app.cfg, if defined'''` <br>
 &nbsp;&nbsp;&nbsp;`try:` <br>'
