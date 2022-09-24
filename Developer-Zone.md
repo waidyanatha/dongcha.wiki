@@ -11,13 +11,13 @@ The order of preference for assigning the<br>
 `self.logPath = os.path.join(self.rootDir,__logs_path__)` <br>
 `''' try kwargs, replace logs path if defined '''` <br>
 `if "LOGS_PATH" in kwargs.keys():` <be>
->>> `self.logPath = kwargs['LOGS_PATH']` <br>
-`else:` <br>
-&nbsp;&nbsp;&nbsp;`''' next try app.cfg, if defined'''` <br>
-&nbsp;&nbsp;&nbsp;`try:` <br>'
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`self.logPath = os.path.join(self.rootDir,config.get('LOGGING','LOGPATH'))`<br>
-&nbsp;&nbsp;&nbsp;`except:`<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`pass`<br>
+> `self.logPath = kwargs['LOGS_PATH']` <br>
+`else:` <be>
+> `''' next try app.cfg, if defined'''` <be>
+> `try:` <br>'
+>> `self.logPath = os.path.join(self.rootDir,config.get('LOGGING','LOGPATH'))`<be>
+> `except:`<be>
+>> `pass`<br>
 
 
 # Three core classes
