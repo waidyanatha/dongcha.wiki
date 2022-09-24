@@ -12,11 +12,11 @@ The order of preference for assigning the<br>
 `''' try kwargs, replace logs path if defined '''` <br>
 `if "LOGS_PATH" in kwargs.keys():` <be>
 > `self.logPath = kwargs['LOGS_PATH']` <br>
-`else:` <be>
-> `''' next try app.cfg, if defined'''` <be>
+`else:` <br>
+> `''' next try app.cfg, if defined'''` <br>
 > `try:` <br>'
->> `self.logPath = os.path.join(self.rootDir,config.get('LOGGING','LOGPATH'))`<be>
-> `except:`<be>
+>> `self.logPath = os.path.join(self.rootDir,config.get('LOGGING','LOGPATH'))`<br>
+> `except:`<br>
 >> `pass`<br>
 
 
