@@ -10,6 +10,11 @@ App |<br>
 
 The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the [MODULES] section. 
 ```
+##
+## e.g. wrangler/app.cfg
+## [MODULES]
+## ota = scraper
+##
 [MODULES]
 entity_X = function_X1, function_X2, function_X3
 entity_Y = function_Y1
