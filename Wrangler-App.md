@@ -1,3 +1,5 @@
+# Introduction
+
 # Key Components
 Wrangler is a containerized app that supports ETL jobs. For such it comprises:
 1. app.cfg
