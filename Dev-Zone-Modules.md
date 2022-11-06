@@ -3,7 +3,6 @@ The app modules follow a strict structure. Developers must follow the structure 
 
 # Hierarchy
 App |<br>
-    |<br>
 ------ module |<br>
 --------------- Entities |<br>
 -------------------------- Functions |<br>
