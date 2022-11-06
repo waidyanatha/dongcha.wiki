@@ -7,7 +7,7 @@ ___rezAWARE___ is a [situational awareness](https://en.wikipedia.org/wiki/Situat
 * _Prescriptive_ - what might be done?
 * _Cognitive_ - what is the behavior?
 
-The rezAWARE tools and processes will support an organization to mature from descriptive to cognitive analytics. For such data being the key ingredient, the rezAWARE core components offer:
+The rezAWARE tools and processes will support an organization to mature from [descriptive to cognitive analytics](https://swifterm.com/the-difference-between-descriptive-diagnostic-predictive-and-cognitive-analytics/). For such data being the key ingredient, the rezAWARE core components offer:
 1. _Wrangler_ - for processing data extract, transform, and load automated pipelines
 1. _Mining_ - Artificial Intelligence (AI) and Machine Learning (ML) analytical methods
 1. _Visuals_ - interactive dashboards with visual analytics for Business Intelligence (BI)
