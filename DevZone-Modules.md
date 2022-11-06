@@ -4,11 +4,15 @@ The app modules follow a strict structure. Developers must follow the structure 
 # App Hierarchy
 App |<br>
 ------ Modules |<br>
------------------ Entities |<br>
----------------------------- Functions |<br>
-------------------------------------------Packages<br>
+------------------ Entities |<br>
+----------------------------- Functions |<br>
+--------------------------------------------Packages<br>
 
-The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the [MODULES] section. 
+## app.cfg
+The ___app.cfg___ file follows the python [ConfigParser](https://docs.python.org/3/library/configparser.html) taxonomy. each app's (datamart, mining, utils, visuals, & wrangler) configuration information is described in this file. In the section below the relevant sections are discussed.  
+
+### [MODULES]
+The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the ___[MODULES]___ section. 
 ```
 ##
 ## e.g. wrangler/app.cfg
@@ -19,5 +23,31 @@ The applicable module entities and functions must be defined in the _app.cfg_ fi
 entity_X = function_X1, function_X2, function_X3
 entity_Y = function_Y1
 ```
+
+### [DATASTORE]
+Set the default data storage mode; i.e. local or cloud file system. Furthermore, specifies
+the root directory, which is also used to define the AWS Bucket name.
+```
+#   e.g., mode = AWS-S3-BUCKET & root = rezaware-wrangler-source-code (bucket name)
+#   e.g., mode = LOCAL-FS & root = rezaware (directory name rezaware app is in)
+mode = local-fs
+root = rezaware
+```
+
+### [HOSTS]
+Defines the server IP. Required for establishing database and web connections. 
+The application hosting location can be replaced with deployed URL.
+```
+#  default localhost
+hostIP = 127.0.0.1
+```
+
 ## Data & Logs
-The folder structure for data and logs follows the same as modules. Simply replace the ___modules___ folder with ___data___ or ___logs___. This makes it easy to manage the data and logs. Moreover, the abstraction allows for implementing a common framework for reading and writing data and logs.
+The folder structure for data and logs follows the same as the modules. Simply replace the ___modules___ folder with ___data___ or ___logs___. This makes it easy to manage the data and logs. Moreover, the abstraction allows for implementing a common framework for reading and writing data and logs. For example:
+```
+## data path
+wrangler/data/ota/scaper
+## log path
+wrangler/logs/ota/scraper
+```
+
