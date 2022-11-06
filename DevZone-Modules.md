@@ -3,10 +3,10 @@ The app modules follow a strict structure. Developers must follow the structure 
 
 # Hierarchy
 App |<br>
------- module |<br>
----------------- Entities |<br>
---------------------------- Functions |<br>
---------------------------------------- -Packages<br>
+------ Modules |<br>
+----------------- Entities |<br>
+---------------------------- Functions |<br>
+---------------------------------------- -Packages<br>
 
 The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the [MODULES] section. 
 ```
