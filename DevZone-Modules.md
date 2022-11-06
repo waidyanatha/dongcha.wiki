@@ -34,12 +34,32 @@ mode = local-fs
 root = rezaware
 ```
 
-### [HOSTS]
+#### [HOSTS]
 Defines the server IP. Required for establishing database and web connections. 
 The application hosting location can be replaced with deployed URL.
 ```
 #  default localhost
 hostIP = 127.0.0.1
+```
+
+#### [DATABASE]
+Defines the database connectivity information
+```
+#--database types: mysql, postgresql (default: postgres)
+dbType = postgresql
+#--port default 5432
+dbPort = 5432
+#--database driver
+#  postgresql: 'org.postgresql.Driver'
+dbDriver = org.postgresql.Driver
+#--database name
+dbName = rezstage
+#--schema name
+dbSchema = lakehouse
+#--username and password to connect
+#  default db_user=postgres, db_pswd = postgres
+dbUser = postgres
+dbPswd = postgres
 ```
 
 ## Data & Logs
