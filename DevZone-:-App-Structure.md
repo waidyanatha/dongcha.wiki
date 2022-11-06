@@ -1,15 +1,22 @@
 # Introduction
-The app modules follow a strict structure. Developers must follow the structure to ensure coherence across the app as well as the rezaware platform. We describe the know-how for managing app modules
+The app modules follow a strict structure. Developers must follow the structure to ensure coherence across the app as well as the rezaware platform. We describe the know-how for managing app modular entities and functional packages.
 
 # App Hierarchy
 
-| app | --has-- | modules | --have-- | entities | --have-- | functions | --have-- | packages |
+| app | -- has -- | module:entities | -- have -- | functional:packages |
 
 App |<br>
------- Modules |<br>
------------------- Entities |<br>
------------------------------ Functions |<br>
---------------------------------------------Packages<br>
+------ Module:Entities |<br>
+----------------------------- Functional:Packages<br>
+
+## Structure 
+An entity folder embedded inside the app/modules folder holds a set of functional packages specific to that entity. For example, ``` wrangler/modules/ota/scraper ``` defines the _Online-Travel-Agency_ (OTA) related functionality for housing classes (or packages) of _scraper_ functions for scraping OTA website data. Central to configuring a particular app's environment variables is the ___app.cfg___ file and the ___rezaware.py___ class.
+
+## REZAWARE.PY
+The class contains the main methods:
+1. Setting up the app.ini for the functional packages
+1. reading and writing the configuration data
+1. reading and writing log files
 
 ## APP.CFG
 The ___app.cfg___ file follows the python [ConfigParser](https://docs.python.org/3/library/configparser.html) taxonomy. Each app's (datamart, mining, utils, visuals, & wrangler) configuration information is described in this file. Information from the app.cfg will be copied into individual module functions ___app.ini___ files. Thereby, bringing deployment-independent coherence for all the packages to function easily. The relevant sections are discussed in the section below.  
