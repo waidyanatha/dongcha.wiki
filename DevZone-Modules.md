@@ -8,10 +8,10 @@ App |<br>
 ----------------------------- Functions |<br>
 --------------------------------------------Packages<br>
 
-## app.cfg
-The ___app.cfg___ file follows the python [ConfigParser](https://docs.python.org/3/library/configparser.html) taxonomy. each app's (datamart, mining, utils, visuals, & wrangler) configuration information is described in this file. In the section below the relevant sections are discussed.  
+## APP.CFG
+The ___app.cfg___ file follows the python [ConfigParser](https://docs.python.org/3/library/configparser.html) taxonomy. Each app's (datamart, mining, utils, visuals, & wrangler) configuration information is described in this file. Information from the app.cfg will be copied into individual module functions ___app.ini___ files. Thereby, bringing deployment-independent coherence for all the packages to function easily. The relevant sections are discussed in the section below.  
 
-### [MODULES]
+#### [MODULES]
 The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the ___[MODULES]___ section. 
 ```
 ##
@@ -24,7 +24,7 @@ entity_X = function_X1, function_X2, function_X3
 entity_Y = function_Y1
 ```
 
-### [DATASTORE]
+#### [DATASTORE]
 Set the default data storage mode; i.e. local or cloud file system. Furthermore, specifies
 the root directory, which is also used to define the AWS Bucket name.
 ```
@@ -62,12 +62,20 @@ dbUser = postgres
 dbPswd = postgres
 ```
 
-## Data & Logs
-The folder structure for data and logs follows the same as the modules. Simply replace the ___modules___ folder with ___data___ or ___logs___. This makes it easy to manage the data and logs. Moreover, the abstraction allows for implementing a common framework for reading and writing data and logs. For example:
+#### [LOGGER]
+All logging parameters are defined here. 
 ```
-## data path
-wrangler/data/ota/scaper
-## log path
-wrangler/logs/ota/scraper
+#--directory path to store logs
+#  defaulat logs/
+Path = logs/
+File = app.log
+#--logging level to set DEBUG, ERROR, WARNING, INFO
+Level = DEBUG
+#--append or write over the logs
+#  default: 'a' to append, 'w+' to overwrite 
+Mode = w+
+#--loggin format
+#  default: %(asctime)s - %(name)s - %(levelname)s - %(message)s'
+# logFormat = %(asctime)s - %(name)s - %(levelname)s - %(message)s
+Format = asctime,name,levelname,message
 ```
-
