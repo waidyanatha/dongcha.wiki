@@ -54,7 +54,7 @@ There are a standard set of required properties that are used across the package
     self.appDir = config.get("CWDS",self.__app__)
 
 ## declare the logger handler
-    logger = logs.get_logger(
+    self.logger = logs.get_logger(
         cwd=self.rezHome,
         app=self.__app__, 
         module=self.__module__,
