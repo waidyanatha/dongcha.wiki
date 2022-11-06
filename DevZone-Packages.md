@@ -4,7 +4,6 @@ A package is a file consisting of classes and methods. A package can be imported
 # Standard class elements
 1. Default property values
 1. Default import packages
-1. Properties
 1. init() method
 
 ## Default property values
@@ -34,7 +33,7 @@ The following packages are necessary for the rezaware platform specific utils to
 
 ```
 
-## Properties
+## init() method
 There are a standard set of required properties that are used across the package
 ```
 ## identifying the class and methods in logs and error messages
