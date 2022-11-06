@@ -6,4 +6,11 @@ App |<br>
 ------ module |<br>
 ---------------- Entities |<br>
 --------------------------- Functions |<br>
-----------------------------------------Packages<br>
+--------------------------------------- -Packages<br>
+
+The applicable module entities and functions must be defined in the _app.cfg_ file. They are defined in the [MODULES] section. 
+```
+[MODULES]
+entity_X = function_X1, function_X2, function_X3
+entity_Y = function_Y1
+```
