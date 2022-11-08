@@ -41,17 +41,40 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
 #### storeMode
 :
 ```
-# Set the storage mode
-clsRW.storeMode = "LOCAL-FS"
-# Get the storage mode
-_mode = clsRW.storeMode
+        # Set the storage mode
+        clsRW.storeMode = "LOCAL-FS"
+        # Get the storage mode
+        _mode = clsRW.storeMode
 ```
 #### storeRoot
 ```
-# Set the store root
-clsRW.storeRoot = "/home/nuwan/workspace/rezaware"
-# OR clsRW.storeRoot = "rezaware-wrangler-source-code"
-#
-# Get the store root
-_data_root = clsRW.storeRoot
+        # Set the store root
+        clsRW.storeRoot = "/home/nuwan/workspace/rezaware"
+        #
+        # OR for AWS Bucket
+        clsRW.storeRoot = "rezaware-wrangler-source-code"
+        #
+        # Get the store root
+        _data_root = clsRW.storeRoot
 ```
+
+#### Read a file
+```
+        # to receive the data as a pandas dataframe
+        __as_type__ = "PANDAS"
+        # relative path to the file
+        __folder_path__ = "wrangler/data/ota/scraper/hospitality/bookings/"
+        # here we are reading a json file
+        __file_name__ = "something.json"
+        # specify the file type if reading multiple files
+        __file_type__ = None
+        # set initialize the properties to read the data
+        store_props = {
+            "asType":__as_type__,
+            "filePath":__folder_path__,
+            "fileName":__file_name__
+        }
+        # set the store data
+        clsRW.storeData = store_props
+        # view the data
+        print(clsRW.storeData```
