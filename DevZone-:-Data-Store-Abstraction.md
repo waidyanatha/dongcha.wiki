@@ -16,3 +16,25 @@ wrangler/data/ota/scaper
 
 # filesRW.py
 Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. It is designed to offer transparency to data read/write from folders and files that are stored in the cloud or local/remote machine's file system.
+
+## How to use it
+### Currently supported
+#### Storage modes
+```
+        self._storeModeList = [
+            'local-fs',     # local hard drive on personal computer
+            'aws-s3-bucket' # cloud amazon AWS S3 Bucket storage
+        ]
+```
+#### data types
+```
+        self._asTypeList = [
+            'STR',   # text string ""
+            'LIST',  # list of values []
+            'DICT',  # dictionary {}
+            'ARRAY', # numpy array ()
+            'SET',   # set of values ()
+            'PANDAS', # pandas dataframe
+            'SPARK',  # spark dataframe
+        ]   # list of data types to convert content to
+```
