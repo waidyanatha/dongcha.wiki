@@ -38,3 +38,20 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
             'SPARK',  # spark dataframe
         ]   # list of data types to convert content to
 ```
+#### storeMode
+:
+```
+# Set the storage mode
+clsRW.storeMode = "LOCAL-FS"
+# Get the storage mode
+_mode = clsRW.storeMode
+```
+#### storeRoot
+```
+# Set the store root
+clsRW.storeRoot = "/home/nuwan/workspace/rezaware"
+# OR clsRW.storeRoot = "rezaware-wrangler-source-code"
+#
+# Get the store root
+_data_root = clsRW.storeRoot
+```
