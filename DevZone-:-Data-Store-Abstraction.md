@@ -1,0 +1,18 @@
+# Introduction
+The abstraction allows for seamlessly reading and writing unstructured data from:
+* local file systems on your personal computer
+* cloud storage such as AWS S3 Buckets, Google GCP, Azure blog storage
+* Other remote NTFS, FAT32, etc type hard drives
+
+One must define the storage mode (e.g., 'LOCAL-FS', 'AWS-S3-Bucket') the root path or name (e.g. AWS S3 Bucket Name or absolute path to the main rezaware folder: /home/username/rezaware/). Thereafter, data can be retrieved from any relative folder path (or AWS S3 Key) that is converted into a desired data type (e.g. DICT, TEXT, PANDAS, and so on). 
+ 
+# Folder Structure
+
+The folder structure for data follows the same as the modules. Simply replace the ___modules___ folder with ___data___. This makes it easy to manage and reference module-entity and function-package specific the data. This level of abstraction allows for implementing a common framework across all apps, module-entity, and function-package reads and writes. For example:
+```
+## folder path to entity = ota and function = scraper
+wrangler/data/ota/scaper
+```
+
+# filesRW.py
+Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. It is designed to offer transparency to data read/write from folders and files that are stored in the cloud or local/remote machine's file system.
