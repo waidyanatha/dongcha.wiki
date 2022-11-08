@@ -8,3 +8,5 @@ The folder structure for data follows the same as the modules. Simply replace th
 wrangler/data/ota/scaper
 ```
 
+# filesRW.py
+Central to data read and write is the ```utils/modules/etl/load/dataio.py```. It is designed to offer transparency to data read/write from folders and files that are stored in the cloud or local/remote machine's file system.
