@@ -61,3 +61,24 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
        ### retrieve data from another function with xcom ####
         ti = kwargs['ti']
         _your_pull_var_name=ti.xcom_pull(key='your_push_var_name')
+
+#### Define the tasks to execute the function
+```
+    ''' task to execute the some_function '''
+    some_task_x = PythonOperator(
+        task_id='some_task_unique_name',
+        python_callable=some_task_unique_name,
+    )
+    some_task_x.doc_md = dedent(
+        """\
+    #### give the documentation a heading
+    
+    describe the rest of the content here; it will appear in the airflow tasks manager
+    """
+    )
+```
+
+#### Finally define the DAG
+```
+[parallel_task_u, parallel_task_v] >> some_task_x >> final_task_z >>
+```
