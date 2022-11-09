@@ -76,7 +76,7 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
     describe the rest of the content here; it will appear in the airflow tasks manager
     """
     )
-```
+"""```
 
 #### Finally define the DAG
 ```
