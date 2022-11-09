@@ -20,5 +20,44 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
    * thereafter, transfer the function calls to the DAG file
    * any modifications to the DAG file should be first tested using the associated Notebook
 
-# Typical sections of a DAG
+## Typical code sections
+#### Non-airflow-related third-party python package imports
+```
+    ### import standard python classes
+    import os
+    import sys
+    from datetime import datetime, date, timedelta
+    import traceback
+    import logging
+```
 
+#### Our own python packages
+```
+### inhouse libraries to initialize, extract, transform, and load
+    sys.path.insert(1,"/home/nuwan/workspace/rezaware/")
+    import rezaware as reza
+    from wrangler.modules.ota.scraper import propertyScrapers as ps #, scraperUtils as otasu
+    from utils.modules.etl.load import sparkwls as spark
+```
+
+#### App vars
+```
+    __search_window_days__ = 1   # set the search window length 
+    __page_offset__ = 1         # set the page offset for building URLs
+    __page_upper_limit__ = 3   # maximum number of pages for building URLs
+    __schedule_interval__ = 5   # number of hours between runs 
+
+```
+
+#### Define your functions
+```
+    def some_function(*args,**kwargs):
+        ### your code ###
+
+        ### pass data between functions using xcom ###
+        ti = kwargs['ti']
+        ti.xcom_push(key='your_push_var_name', value='associated_value_name')
+
+       ### retrieve data from another function with xcom ####
+        ti = kwargs['ti']
+        _your_pull_var_name=ti.xcom_pull(key='your_push_var_name')
