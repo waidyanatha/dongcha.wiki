@@ -64,7 +64,7 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
 
 #### Define the tasks to execute the function
 ```
-    ''' task to execute the some_function '''
+    ### task to execute the some_function ###
     some_task_x = PythonOperator(
         task_id='some_task_unique_name',
         python_callable=some_task_unique_name,
