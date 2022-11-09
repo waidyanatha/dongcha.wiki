@@ -80,5 +80,5 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
 
 #### Finally define the DAG
 ```
-[parallel_task_u, parallel_task_v] >> some_task_x >> final_task_z >>
+[parallel_task_u, parallel_task_v] >> some_task_x >> final_task_z
 ```
