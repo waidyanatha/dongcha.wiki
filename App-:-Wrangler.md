@@ -13,8 +13,8 @@ Wrangler is a containerized app that supports ETL jobs. For such it comprises:
 
 ## Modules
 
-### OTA (Online Travel Agency)
-Associate data ETL processes from OTA websites. These are either scraped, downloaded, or directly linked through API services. It differs from the processes of getting data directly from the OTA service owner such as a hotel chain or an airline.
+### OTA
+Associate data ETL processes from OTA (Online Travel Agency) websites. These are either scraped, downloaded, or directly linked through API services. It differs from the processes of getting data directly from the OTA service owner such as a hotel chain or an airline.
 
 ### Assets
 It's related to economic activities and the ETL processes are associated with financial and tradable items. They range from market trading information of various asset classes. 
