@@ -4,6 +4,22 @@
 
 ## ETL
 
+### Load
+
+#### AWS S3 work loads
+
+#### Files Read/Write
+
+#### NoSQL worked loads
+
+#### Spark work loads
+
+### Transform
+
+#### Clean
+
+#### Enrish
+
 ## ML
 Machine Learning (ML) utilities are common and reusable functional packages. They simply take a dataset and return the results as instructed by the ML class methods.
 
