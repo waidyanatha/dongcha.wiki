@@ -29,7 +29,7 @@ Machine Learning (ML) utilities are common and reusable functional packages. The
 Dimensionality Reduction (dimreduc)
 
 ### NatLang
-Natural Language (NatLang) Processing (NLP) work loads.
+Natural Language (NatLang) Processing (NLP) workloads.
 
 ### Statistics
 
