@@ -31,6 +31,16 @@ The [FilesRW Abstraction](https://github.com/waidyanatha/rezaware/wiki/DevZone-:
 Machine Learning (ML) utilities are common and reusable functional packages. They simply take a dataset and return the results as instructed by the ML class methods.
 
 ### Cluster
+There are three packages with two that separate point (cloud) clustering from graph clustering (or subgraph community detection). The third package is for computing the cluster quality measures with the point of graph clustering.
+
+#### Point
+The package provides a consistent and common structure for all clustering categories. It makes it easy to simply give the data set and instruct the clustering category to receive clustered and labeled data. In the `points.py` package the main function `cluster_n_label_data` must be provided with a:
+* dataset without any NaN values; either as a 
+   * _pandas_ `dataframe` with, at least, two columns to build a _numpy_ `ndarray`
+   * _numpy_ `ndarray`
+* clustering category name, like `k-means`,`denclue`,`dbscan`, and so on
+* columns (optional) if there are non-numeric columns, then the columns attribute can be used to specify a list of numeric columns to consider
+* KWARGS are used to instruct other cluster category-specific properties, such as `n_clusters`, `max_iters`, `epsilon`
 
 ### DimReduc
 Dimensionality Reduction (dimreduc)
