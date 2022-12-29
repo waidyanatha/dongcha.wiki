@@ -41,7 +41,12 @@ Natural Language (NatLang) Processing (NLP) workloads.
 ### Statistics
 
 ### Timeseries
+All packages are designed for managing timeseries functions. Therefore, at least, one of the attributes must be year, month, day, datetime, or timestamp based.
 
+#### Rollingstats
+A `pyspark` function for computing the mean, standard deviation, or sum of a timeseries dataset. The `simple_moving_stats` function must be instructed with the following:
+1. name of the `DATEATTRIBUTE` that defines the time attribute
+1. a `WINLENGH` and `WINUNIT` that defines the window length; i.e. 7-day , 30-day, etc
 
 # Packages
 1. app.cfg
