@@ -6,13 +6,18 @@
 
 ### Load
 
-#### AWS S3 work loads
+#### AWS S3 workloads
+Work In Progress
 
 #### Files Read/Write
+The FilesRW gives two simple functions: 
+1. Read_data function can read a set of files into the desired `as_type` specified dtype such as dict, dataframe, list, etc
+1. Write_data function will write the data of dtype into a file of a desired file format; such as CSV, JSON, TXT, and so on
+The file read and write can be from your local HDD or cloud storage. The `storeMode` defines where the data is physically located
 
 #### NoSQL worked loads
 
-#### Spark work loads
+#### Spark workloads
 
 ### Transform
 
