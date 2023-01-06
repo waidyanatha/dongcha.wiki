@@ -113,4 +113,5 @@ Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleClo
 ```
 * gcs-connector-hadoop3-2.2.10.jar
 * google-http-client-1.42.3.jar
+* google-api-client-2.1.1.jar
 ```
