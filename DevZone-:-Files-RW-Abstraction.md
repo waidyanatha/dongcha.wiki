@@ -80,6 +80,7 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
         print(clsRW.storeData```
 
 # Dependencies
+
 The pyspark integration requires several ```.jar``` file for the implemented local, aws s3, and gcs read/write to work. 
 * These packages can be downloaded from the [https://mvnrepository.com/](Marven MVN Repository).
 * They must be copied to ```$SPARK_HOME/jars/``` folder (e.g. ```/opt/spark/jars/```
