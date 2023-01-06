@@ -94,7 +94,9 @@ ___NOTE___ it has not been fully tested whether all of them are necessary
 __Additionally__ the JAR files must be compatible with the Apache Spark installation. The following JAR files were tested with Spark 3.3.3 and Hadoop 3.3.4
 
 ### Local File System
-* ```postgresql-42.5.0.jar```
+```
+* postgresql-42.5.0.jar
+```
 
 ### AWS-S3-Bucket
 ```
@@ -103,7 +105,10 @@ __Additionally__ the JAR files must be compatible with the Apache Spark installa
 * aws-java-sdk-s3-1.12.376.jar
 * hadoop-aws-3.3.4.jar
 * jets3t-0.9.4.jar
+```
 
 ### Google-Storage
-* ```gcs-connector-hadoop3-2.2.10.jar```
-* ```google-http-client-1.42.3.jar```
+```
+* gcs-connector-hadoop3-2.2.10.jar
+* google-http-client-1.42.3.jar
+```
