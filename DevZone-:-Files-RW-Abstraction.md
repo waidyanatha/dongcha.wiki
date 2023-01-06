@@ -22,8 +22,9 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
 #### Storage modes
 ```
         self._storeModeList = [
-            'local-fs',     # local hard drive on personal computer
-            'aws-s3-bucket' # cloud amazon AWS S3 Bucket storage
+            'local-fs',      # local hard drive on personal computer
+            'aws-s3-bucket', # cloud amazon AWS S3 Bucket storage
+            'google-storage',# google cloud storage
         ]
 ```
 #### data types
