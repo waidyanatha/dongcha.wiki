@@ -85,7 +85,7 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
 The pyspark integration requires several ```.jar``` file for the implemented local, aws s3, and gcs read/write to work. 
 * These packages can be downloaded from the [https://mvnrepository.com/](Marven MVN Repository).
 * They must be copied to ```$SPARK_HOME/jars/``` folder (e.g. ```/opt/spark/jars/```
-* Depending on the set ```storeMode``` in one of the items in the [storeModeList](#storage-modes) ```['local-fs','aws-s3-bucket','google-storage']``` the class property ```jarDir``` must be set to the relevant  ```.jar``` file.
+* Depending on the set [storeMode](#storemode) in one of the items in the [storeModeList](#storage-modes) the class property ```jarDir``` must be set to the relevant  ```.jar``` file.
    * _local-fs_ (optional) ```self.jarDir = "$SPARK_HOME/jars/postgresql-42.5.0.jar"```
    * _aws-s3-bucket_ ```self.jarDir = "$SPARK_HOME/jars/aws-java-sdk-s3-1.12.376.jar"```
    * _google-storage_ ``self.jarDir = "$SPARK_HOME/jars/gcs-connector-hadoop3-2.2.10.jar"```
