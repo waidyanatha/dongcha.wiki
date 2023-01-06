@@ -39,7 +39,6 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
         ]   # list of data types to convert content to
 ```
 #### storeMode
-:
 ```
         # Set the storage mode
         clsRW.storeMode = "LOCAL-FS"
@@ -77,7 +76,7 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
         # set the store data
         clsRW.storeData = store_props
         # view the data
-        print(clsRW.storeData```
+        print(clsRW.storeData
 ```
 
 # Dependencies
@@ -98,11 +97,12 @@ __Additionally__ the JAR files must be compatible with the Apache Spark installa
 * ```postgresql-42.5.0.jar```
 
 ### AWS-S3-Bucket
-* ```aws-java-sdk-core-1.12.376.jar```
-* ```aws-java-sdk-dynamodb-1.12.376.jar```
-* ```aws-java-sdk-s3-1.12.376.jar```
-* ```hadoop-aws-3.3.4.jar```
-* ```jets3t-0.9.4.jar```
+```
+* aws-java-sdk-core-1.12.376.jar
+* aws-java-sdk-dynamodb-1.12.376.jar
+* aws-java-sdk-s3-1.12.376.jar
+* hadoop-aws-3.3.4.jar
+* jets3t-0.9.4.jar
 
 ### Google-Storage
 * ```gcs-connector-hadoop3-2.2.10.jar```
