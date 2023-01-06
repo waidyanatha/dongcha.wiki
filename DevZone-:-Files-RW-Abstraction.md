@@ -89,6 +89,7 @@ The pyspark integration requires several ```.jar``` file for the implemented loc
    * _local-fs_ (optional) ```self.jarDir = "$SPARK_HOME/jars/postgresql-42.5.0.jar"```
    * _aws-s3-bucket_ ```self.jarDir = "$SPARK_HOME/jars/aws-java-sdk-s3-1.12.376.jar"```
    * _google-storage_ ``self.jarDir = "$SPARK_HOME/jars/gcs-connector-hadoop3-2.2.10.jar"```
+* It also helps copying ```$HADOOP_HOME/etc/hadoop/core-site.xml``` to ```$SPARK_HOME/conf/```
 
 ## Required JAR files
 ___NOTE___ it has not been fully tested whether all of them are necessary
