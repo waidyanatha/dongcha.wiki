@@ -109,6 +109,7 @@ __Additionally__ the JAR files must be compatible with the Apache Spark installa
 ```
 
 ### Google-Storage
+Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleCloudDataproc/hadoop-connectors (github.com)](https://github.com/GoogleCloudDataproc/hadoop-connectors/tree/master/gcs).
 ```
 * gcs-connector-hadoop3-2.2.10.jar
 * google-http-client-1.42.3.jar
