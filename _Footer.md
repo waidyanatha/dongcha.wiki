@@ -1,1 +1,1 @@
-_Copyrights @ 2022 Reservation Gateway (Private) Limited, all rights reserved_
+_Copyrights @ 2023 Reservation Gateway (Private) Limited, all rights reserved_
