@@ -103,13 +103,14 @@ There are four key functions to support CRUD the database tables, read views, or
 ## Read data from the table(s)
 ```
     @classmethod
-    def read_data_from_table(self,
-                             select:str="",
-                             db_table:str="",
-                             db_column:str="",
-                             lower_bound=None,
-                             upper_bound=None,
-                             **kwargs):
+    def read_data_from_table(
+        self,
+        select:str="",
+        db_table:str="",
+        db_column:str="",
+        lower_bound=None,
+        upper_bound=None,
+        **kwargs) -> DataFrame:
 ```
 * Madetory that either the ```select``` attribute or ```db_table``` must be specified
    * _select_ attribute takes an SQL query statement as a single string
@@ -136,3 +137,36 @@ There are four key functions to support CRUD the database tables, read views, or
       * if the schema is not specified the function will default to the schema name set in the class property
 * The ```**kwargs``` can be used to 
    * set the ```self.session``` and ```self.dbConnURL``` parameters; if unspecified will use default values
+
+# Function (@staticmethods)
+There are several functions to support data cleansing and enrichment that can be directly performed using the same class.
+
+## Data imputation
+```
+    @staticmethod
+    def impute_data(
+        self,
+        data,
+        column_subset:list=[],
+        strategy:str="mean",
+        **kwargs
+    ) -> DataFrame:
+```
+* The ```data``` set must be a valid pyspark dataframe
+* A list ```column_subset``` (optional) can be specified to apply the imputation on; else will default to all columns
+* The ```strategy``` defines the _mean_, _median_, or _mode_ methods to apply
+* At this instance the ```**kwargs``` are unused.
+
+## Count column Nulls
+```
+    @staticmethod
+    def count_column_nulls(
+        data,
+        column_subset:list=[],
+        **kwargs,
+    ) -> DataFrame:
+```
+* The ```data``` set must be a valid pyspark dataframe
+* A list ```column_subset``` (optional) can be specified to count the null cells; else will default to all columns
+* At this instance the ```**kwargs``` are unused.
+
