@@ -65,5 +65,34 @@ The necessary parameters for the two config sections are discussed below.
 
 # Setting Class Properties
 There are two ways to set the class properties
-1. Passing the property values to the CRUD function as key value pairs
+1. Passing the property values to the CRUD function as key value pairs; e.g. ```kwargs['DBTYPE']='postgresql'```
 1. Simply using the _setter_ function of the property; e.g. ```clsDB.dbType = 'postgresql'```
+
+## Class properties
+
+### DB parameters
+```
+    self._dbType     # set/get db type; e.g. PostgreSQL, MySQL, 
+    self._dbDriver   # set/get db driver; default 'org.postgresql.Driver'
+    self._dbHostIP   # set/get db IP address; default localhost = 127.0.0.1
+    self._dbPort     # set/get db TCP/IP port; default 5432
+    self._dbName     # set/get db name
+    self._dbSchema   # set/get db schema name
+    self._partitions # set/get number of partitions; default = 2
+    self._dbUser     # set/get db schema username
+    self._dbPswd     # set/get db schema password
+    self._dbConnURL  # set/get db connection url
+```
+
+### Spark session parameters
+```
+    self._homeDir   # set/get the $SPARK_HOME path
+    self._binDir    # set/get the $SPARK_HOME\bin path
+    self._config    # set/get the config type; defulat 'spark.jars'
+    self._jarDir    # set/get the $SPARK_HOME/jars file; default postgresql-42.5.0.jar
+    self._appName   # set/get spark appName; default is constructed from package identifiers 
+    self._master    # set/get master = local[*], mesos, or yarn
+    self._rwFormat  # set/get read/write formal; default 'jdbc'
+    self._session   # set/get spark session
+    self._saveMode  # set/get savemode = append or overwrite
+```
