@@ -38,26 +38,32 @@ The necessary parameters for the two config sections are discussed below.
     dbpswd = mydbpswd
 ```
 ## Spark config settings
+### Prerequisits
+* install and setup spark: https://computingforgeeks.com/how-to-install-apache-spark-on-ubuntu-debian/
+* also install findspark by running >>> python3 -m pip install findspark
+
 ```
-[SPARK]
-#--settings to connect to the database to perform work loads '''
-#  install and setup spark: https://computingforgeeks.com/how-to-install-apache-spark-on-ubuntu-debian/
-#  also install findspark by running >>> python3 -m pip install findspark
-# $SPARK_HOME directory
-homedir = /opt/spark/
-# $SPARK_HOME/bin directory
-bindir = /opt/spark/bin
-# spark config type; default spark.jars
-config = spark.jars
-#  to download Postgres JDBC drivers: https://jdbc.postgresql.org/
-jardir = /opt/spark/jars/postgresql-42.5.0.jar
-# master can be local[*], mesos, or yarn
-master = local[1]
-# partitions can be any number based on the number of clusters and cores
-partitions = 2
-# default format is jdbc
-format = jdbc
-# savemode can be append or overwrite
-savemode = Append
+    [SPARK]
+    #--settings to connect to the database to perform work loads '''
+    # $SPARK_HOME directory
+    homedir = /opt/spark/
+    # $SPARK_HOME/bin directory
+    bindir = /opt/spark/bin
+    # spark config type; default spark.jars
+    config = spark.jars
+    #  to download Postgres JDBC drivers: https://jdbc.postgresql.org/
+    jardir = /opt/spark/jars/postgresql-42.5.0.jar
+    # master can be local[*], mesos, or yarn
+    master = local[1]
+    # partitions can be any number based on the number of clusters and cores
+    partitions = 2
+    # default format is jdbc
+    format = jdbc
+    # savemode can be append or overwrite
+    savemode = Append
 ```
 
+# Setting Class Properties
+There are two ways to set the class properties
+1. Passing the property values to the CRUD function as key value pairs
+1. Simply using the _setter_ function of the property; e.g. ```clsDB.dbType = 'postgresql'```
