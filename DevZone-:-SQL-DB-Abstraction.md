@@ -64,9 +64,10 @@ The necessary parameters for the two config sections are discussed below.
 ```
 
 # Setting Class Properties
-There are two ways to set the class properties
-1. Passing the property values to the CRUD function as key value pairs; e.g. ```kwargs['DBTYPE']='postgresql'```
-1. Simply using the _setter_ function of the property; e.g. ```clsDB.dbType = 'postgresql'```
+There are three ways to set the class properties. The hierarchy for setting the property values are in the order listed below; i.e. if the parameter is passed through the function, it will overwrite the set value and if not defined will attempt to use the value defined in the config file.
+1. Passing the property values to the CRUD function as key-value pairs; e.g. ```kwargs['DBTYPE']='PostgreSQL'```
+1. Simply using the class property _setter_ function of the property; e.g. ```clsDB.dbType = 'PostgreSQL'```
+1. If defined in the app.cfg, then will set the property parameter with the value defined in the config
 
 ## Class properties
 
