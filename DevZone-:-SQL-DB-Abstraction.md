@@ -13,7 +13,7 @@ The package features include
    a. imputation - to use mean, median, or mode to fill in missing data
    a. count nulls - column-wise count the number of null cells
 
-# APP.CFG
+# Utils APP.CFG
 The necessary parameters for the two config sections are discussed below.
 
 ## Database config settings
@@ -97,3 +97,26 @@ There are three ways to set the class properties. The hierarchy for setting the 
     self._session   # set/get spark session
     self._saveMode  # set/get savemode = append or overwrite
 ```
+# Functions (@ClassMethods)
+There are four key functions to support CRUD the database tables, read views, or call DB stored procedures.
+
+## read data from the table(s)
+```
+    @classmethod
+    def read_data_from_table(self,
+                             select:str="",
+                             db_table:str="",
+                             db_column:str="",
+                             lower_bound=None,
+                             upper_bound=None,
+                             **kwargs):
+```
+* Madetory that either the ```select``` attribute or ```db_table``` must be specified
+   * _select_ attribute takes an SQL query statement as a single string
+   * _db_table_ attribute takes the table, name with or without the schema as a prefix; 
+      * if the schema is not specified the function will default to the schema name set in the class property
+* The ```db_column``` specifies the column to use when applying the partitionings; it is _optional_
+* If the ```lower_bound``` and ```upper_bound``` are specified, then it is applied to the defined partitioning column; also optional
+* The ```**kwargs``` can be used to 
+   * set the ```self.session``` parameters; if unspecified will use default values
+   * set the ```self.partitions``` parameter; if unspecified will use default values
