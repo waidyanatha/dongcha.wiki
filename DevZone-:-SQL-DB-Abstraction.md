@@ -13,10 +13,10 @@ The package features include
    a. imputation - to use mean, median, or mode to fill in missing data
    a. count nulls - column-wise count the number of null cells
 
-# Utils APP.CFG
+# Utils APP.CFG settings
 The necessary parameters for the two config sections are discussed below.
 
-## Database config settings
+## Database settings
 ```
     [DATABASE]
     #--database types: mysql, postgresql (default: postgres)
@@ -37,7 +37,7 @@ The necessary parameters for the two config sections are discussed below.
     dbuser = mydbuser
     dbpswd = mydbpswd
 ```
-## Spark config settings
+## Spark settings
 ### Prerequisits
 * install and setup spark: https://computingforgeeks.com/how-to-install-apache-spark-on-ubuntu-debian/
 * also install findspark by running >>> python3 -m pip install findspark
@@ -85,7 +85,7 @@ There are three ways to set the class properties. The hierarchy for setting the 
     self._dbConnURL  # set/get db connection url
 ```
 
-### Spark session parameters
+### Session parameters
 ```
     self._homeDir   # set/get the $SPARK_HOME path
     self._binDir    # set/get the $SPARK_HOME\bin path
@@ -100,7 +100,7 @@ There are three ways to set the class properties. The hierarchy for setting the 
 # Functions (@ClassMethods)
 There are four key functions to support CRUD the database tables, read views, or call DB stored procedures.
 
-## read data from the table(s)
+## Read data from the table(s)
 ```
     @classmethod
     def read_data_from_table(self,
@@ -117,6 +117,22 @@ There are four key functions to support CRUD the database tables, read views, or
       * if the schema is not specified the function will default to the schema name set in the class property
 * The ```db_column``` specifies the column to use when applying the partitionings; it is _optional_
 * If the ```lower_bound``` and ```upper_bound``` are specified, then it is applied to the defined partitioning column; also optional
+   * The implementer is expected to know or [learn more about partition columns, lower_bound, and upper_bound](https://iceberg.apache.org/docs/latest/spark-queries/) 
 * The ```**kwargs``` can be used to 
-   * set the ```self.session``` parameters; if unspecified will use default values
+   * set the ```self.session``` and ```self.dbConnURL``` parameters; if unspecified will use default values
    * set the ```self.partitions``` parameter; if unspecified will use default values
+
+## Insert data into a table
+```
+    @classmethod
+    def insert_sdf_into_table(
+        self,
+        save_sdf,
+        db_table:str,
+        **kwargs):
+```
+* The ```save_sdf``` defines the data set; if not a pyspark dataframe, the ```self.data``` property will attempt to convert it to a pyspark dataframe. Hence, you can provide a _pandas dataframe_ as well
+* The ```db_table``` attribute takes the table, name with or without the schema as a prefix; 
+      * if the schema is not specified the function will default to the schema name set in the class property
+* The ```**kwargs``` can be used to 
+   * set the ```self.session``` and ```self.dbConnURL``` parameters; if unspecified will use default values
