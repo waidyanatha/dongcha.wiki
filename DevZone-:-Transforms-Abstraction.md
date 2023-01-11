@@ -2,6 +2,7 @@
 
 The package builds on pyspark dataframe SQL functions for transforming data. It mainly handles ETL jobs for cleansing and enriching data. Currently supports
 1. imputation - to use mean, median, or mode to fill in missing data
+1. [pivot and unpivot data tables](https://medium.com/@koushikweblog/pivot-unpivot-data-with-sparksql-pyspark-databricks-89f575f3b3ed)
 1. count nulls - column-wise count the number of null cells
 
 # Functions (@staticmethod)
