@@ -5,13 +5,10 @@ The package builds on [pyspark database read/write](https://medium.com/@usmanazh
 1. necessary JAR files for the respective RDBMS are made available in the ```$SPARK_HOME/jars/``` folder.
 See below for more details.
 
-The package features include
-1. Function to CRUD a database using two ways
-   1. _dbTable_ - defining the schema and table name
-   1. _query_ - defining an SQL query; such as with multiple tables _join_ and _where_ statements
-1. Data cleansing and enrichment functions
-   1. imputation - to use mean, median, or mode to fill in missing data
-   1. count nulls - column-wise count the number of null cells
+The package features include function to CRUD a database using two ways
+1. _dbTable_ - defining the schema and table name
+1. _query_ - defining an SQL query; such as with multiple tables _join_ and _where_ statements
+
 
 # Utils APP.CFG settings
 The necessary parameters for the two config sections are discussed below.
@@ -137,36 +134,3 @@ There are four key functions to support CRUD the database tables, read views, or
       * if the schema is not specified the function will default to the schema name set in the class property
 * The ```**kwargs``` can be used to 
    * set the ```self.session``` and ```self.dbConnURL``` parameters; if unspecified will use default values
-
-# Function (@staticmethods)
-There are several functions to support data cleansing and enrichment that can be directly performed using the same class.
-
-## Data imputation
-```
-    @staticmethod
-    def impute_data(
-        self,
-        data,
-        column_subset:list=[],
-        strategy:str="mean",
-        **kwargs
-    ) -> DataFrame:
-```
-* The ```data``` set must be a valid pyspark dataframe
-* A list ```column_subset``` (optional) can be specified to apply the imputation on; else will default to all columns
-* The ```strategy``` defines the _mean_, _median_, or _mode_ methods to apply
-* At this instance the ```**kwargs``` are unused.
-
-## Count column Nulls
-```
-    @staticmethod
-    def count_column_nulls(
-        data,
-        column_subset:list=[],
-        **kwargs,
-    ) -> DataFrame:
-```
-* The ```data``` set must be a valid pyspark dataframe
-* A list ```column_subset``` (optional) can be specified to count the null cells; else will default to all columns
-* At this instance the ```**kwargs``` are unused.
-
