@@ -7,11 +7,11 @@ See below for more details.
 
 The package features include
 1. Function to CRUD a database using two ways
-   a. _dbTable_ - defining the schema and table name
-   a. _query_ - defining an SQL query; such as with multiple tables _join_ and _where_ statements
+   1. _dbTable_ - defining the schema and table name
+   1. _query_ - defining an SQL query; such as with multiple tables _join_ and _where_ statements
 1. Data cleansing and enrichment functions
-   a. imputation - to use mean, median, or mode to fill in missing data
-   a. count nulls - column-wise count the number of null cells
+   1. imputation - to use mean, median, or mode to fill in missing data
+   1. count nulls - column-wise count the number of null cells
 
 # Utils APP.CFG settings
 The necessary parameters for the two config sections are discussed below.
