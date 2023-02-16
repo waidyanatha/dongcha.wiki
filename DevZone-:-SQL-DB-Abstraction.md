@@ -1,6 +1,6 @@
 # Introduction
 
-[How to use the Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/master/utils/modules/etl/load/sparkFILEwls.py)
+__How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/master/utils/modules/etl/load/sparkFILEwls.py)
 
 The package builds on [pyspark database read/write](https://medium.com/@usmanazhar4/how-to-read-and-write-from-database-in-spark-using-pyspark-150d39cdbb72) features. Moreover, it is designed for spark partitions and [multi node implementation](https://omahony.id.au/tech/2021/06/12/Python-Spark-Postgres-Partitions.html). It supports any RDBMS such as Postgresql, MySQL, MS SQL Server, etc. It has been tested for _postgresql_. An implementation requires defining the:
 1. database connection parameters in the _utils config_ file; namely, ```app.cfg``` ```[DATABASE]``` section
