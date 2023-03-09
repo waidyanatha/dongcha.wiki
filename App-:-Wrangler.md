@@ -22,10 +22,6 @@ Wrangler is a containerized app that supports ETL jobs. For such it comprises:
 ## app.cfg
 In the [wrangler app.cfg](https://github.com/waidyanatha/rezaware/blob/master/wrangler/app.cfg) the primarily associated requirements are setting the respective 
 * [[modules and packages|DevZone-:-App-Structure#modules]]. 
-* Storage configurations
-   * [[file storage options|DevZone-:-Files-RW-Abstraction]]
-   * [[RDBMS connection paramters|DevZone-:-SQL-DB-Abstraction]]
-   * [[NoSQL connection parameters|DevZone-:-NoSQL-Abstraction]]
 * [[logging|DevZone-:-Logs-Abstraction]].
 
 ## Modules
