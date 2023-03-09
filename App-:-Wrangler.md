@@ -1,7 +1,10 @@
 # Introduction
 The **_wrangler_** app is instrumental to ETL tasks. 
-* It reads or streams data, of various formats, from any source.
-* Processes the data into a format that makes domain and functional sense. 
+* Extracts or streams data, of various formats, from any source; mainly using [utils/etl/load](https://github.com/waidyanatha/rezaware/tree/master/utils/modules/etl/load) apache spark workloads
+   * spark file workloads (e.g., csv,txt,pdf,json)
+   * spark RDBMS workloads (e.g., postgres,mysql,etc)
+   * spark NoSQL workloads unstructured data (mongoDB,couchDB,etc)
+* Transforms the data, using [utils/etl/transform](https://github.com/waidyanatha/rezaware/tree/master/utils/modules/etl/transform) into a format that makes domain and functional sense. 
    * The data is extracted and stored in a cleansed and raw form. 
    * raw data is further cleaned, transformed, cataloged, and historically achieved. 
    * historic data is available for further curation and use for [[data mining|App-:-Mining]] (AI/ML), [[visual analytics|App-:-Visuals]], and [[datamart|App-:-Datamart]] services.
