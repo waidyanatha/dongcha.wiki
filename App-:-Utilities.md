@@ -1,13 +1,21 @@
 # Introduction
 
+# Key Components
+
+# APP>CFG
+The [utils app.cfg](https://github.com/waidyanatha/rezaware/blob/master/utils/app.cfg) the primarily associated requirements are setting the respective 
+* [[modules and packages|DevZone-:-App-Structure#modules]]. 
+* Storage configurations
+   * [[file storage options|DevZone-:-Files-RW-Abstraction]]
+   * [[RDBMS connection paramters|DevZone-:-SQL-DB-Abstraction]]
+   * [[NoSQL connection parameters|DevZone-:-NoSQL-Abstraction]]
+* [[logging|DevZone-:-Logs-Abstraction]].
+
 # Modules
 
 ## ETL
 
 ### Load
-
-#### AWS S3 workloads
-Work In Progress
 
 #### Files Read/Write
 The FilesRW gives two simple functions: 
@@ -19,13 +27,11 @@ The [FilesRW Abstraction](https://github.com/waidyanatha/rezaware/wiki/DevZone-:
 
 #### NoSQL worked loads
 
-#### Spark workloads
+#### Spark Database workloads
 
 ### Transform
 
-#### Clean
-
-#### Enrish
+#### Clean-n-Enrich
 
 ## ML
 Machine Learning (ML) utilities are common and reusable functional packages. They simply take a dataset and return the results as instructed by the ML class methods.
@@ -58,12 +64,4 @@ A `pyspark` function for computing the mean, standard deviation, or sum of a tim
 1. name of the `DATEATTRIBUTE` that defines the time attribute
 1. a `WINLENGH` and `WINUNIT` that defines the window length; i.e. 7-day , 30-day, etc
 
-# Packages
-1. app.cfg
-1. clean
-1. enrich
-1. nlp
-1. sparkwls
-1. stat
-
-
+## LIB
