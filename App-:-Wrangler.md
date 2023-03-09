@@ -1,5 +1,6 @@
 # Introduction
-* The **_wrangler_** app is instrumental to ETL tasks. It reads or streams data, of various formats, from any source. Processes the data into a format that makes domain and functional sense. 
+The **_wrangler_** app is instrumental to ETL tasks. 
+* It reads or streams data, of various formats, from any source. Processes the data into a format that makes domain and functional sense. 
 * The data is extracted and stored in a cleansed and raw form. 
    * raw data is further cleaned, transformed, cataloged, and historically achieved. 
    * historic data is available for further curation and use for [[data mining|App-:-Mining]] (AI/ML), [[visual analytics|App-:-Visuals]], and [[datamart|App-:-Datamart]] services.
