@@ -2,7 +2,7 @@
 
 # Key Components
 
-# APP>CFG
+# APP.CFG
 The [utils app.cfg](https://github.com/waidyanatha/rezaware/blob/master/utils/app.cfg) the primarily associated requirements are setting the respective 
 * [[modules and packages|DevZone-:-App-Structure#modules]]. 
 * Storage configurations
