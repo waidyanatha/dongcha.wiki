@@ -1,5 +1,6 @@
 # Introduction
-
+The **wrangler** app is instrumental to ETL tasks. It reads or streams data, of various formats, from any source. Processes the data into a format that makes domain and functional sense. The data is extracted and stored in its raw form. Thereafter, the raw data is further cleaned, transformed, cataloged, and historically achieved. The historic data is available for further curation and use for AI/ML, Visualization, and [Datamart](App-:-Datamart) services.
+ 
 # Key Components
 Wrangler is a containerized app that supports ETL jobs. For such it comprises:
 1. app.cfg
