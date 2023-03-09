@@ -12,12 +12,12 @@ The **_wrangler_** app is instrumental to ETL tasks.
  
 # Key Components
 Wrangler is a containerized app that supports ETL jobs. For such it comprises:
-1. app.cfg
-1. Modules
-1. Notebooks
-1. Data
-1. DB
-1. Logs
+1. [[app.cfg|App-:-Wrangler#appcfg]]
+1. [[Modules|App-:-Wrangler#modules]]
+1. [[Data|App-:-Wrangler#data]]
+1. [[Database|App-:-Wrangler#db-database]]
+1. [[Notebooks|App-:-Wrangler#notebooks]]
+1. [[Logs|App-:-Wrangler#logs]]
 
 ## app.cfg
 In the [wrangler app.cfg](https://github.com/waidyanatha/rezaware/blob/master/wrangler/app.cfg) the primarily associated requirements are setting the respective 
@@ -60,8 +60,8 @@ The sample_data folder contains data that was tried with the template notebooks
 
 ## DB (database)
 
+## Notebooks
+The notebooks are templates that can be extended for any use case. Each notebook is designed to be used with the wrangler package classes.
 ## Logs
 
 
-## Notebooks
-The notebooks are templates that can be extended for any use case. Each notebook is designed to be used with the wrangler package classes.
