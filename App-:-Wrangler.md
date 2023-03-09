@@ -1,5 +1,5 @@
 # Introduction
-The **wrangler** app is instrumental to ETL tasks. It reads or streams data, of various formats, from any source. Processes the data into a format that makes domain and functional sense. The data is extracted and stored in its raw form. Thereafter, the raw data is further cleaned, transformed, cataloged, and historically achieved. The historic data is available for further curation and use for AI/ML, Visualization, and [[DataMart|App-:-Datamart]] services.
+The **wrangler** app is instrumental to ETL tasks. It reads or streams data, of various formats, from any source. Processes the data into a format that makes domain and functional sense. The data is extracted and stored in its raw form. Thereafter, the raw data is further cleaned, transformed, cataloged, and historically achieved. The historic data is available for further curation and use for [[data mining|App-:-Mining]] (AI/ML), [[visual analytics|App-:-Visuals]], and [[datamart|App-:-Datamart]] services.
  
 # Key Components
 Wrangler is a containerized app that supports ETL jobs. For such it comprises:
@@ -11,8 +11,16 @@ Wrangler is a containerized app that supports ETL jobs. For such it comprises:
 1. Logs
 
 ## app.cfg
+In the [wrangler app.cfg](https://github.com/waidyanatha/rezaware/blob/master/wrangler/app.cfg) the primarily associated requirements are setting the respective 
+* [[modules and packages|DevZone-:-App-Structure#modules]]. 
+* Storage configurations
+   * [[file storage options|DevZone-:-Files-RW-Abstraction]]
+   * [[RDBMS connection paramters|DevZone-:-SQL-DB-Abstraction]]
+   * [[NoSQL connection parameters|DevZone-:-NoSQL-Abstraction]]
+* [[logging|DevZone-:-Logs-Abstraction]].
 
 ## Modules
+There are a few domain-specific modules supporting travel and asset management.
 
 ### OTA
 Associate data ETL processes from OTA (Online Travel Agency) websites. These are either scraped, downloaded, or directly linked through API services. It differs from the processes of getting data directly from the OTA service owner such as a hotel chain or an airline.
