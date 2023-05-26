@@ -63,7 +63,10 @@ Natural Language (NatLang) related workloads. It inherits Natural Language Proce
 ```
 
 #### NLP
-The package offers 
+The package offers various sentence cleansing, encoding, semantic similarity scoring, n-gram analysis, and other NLP workloads
+
+#### BOW
+A package that can create and update domain specific Bag Of Words (BOW) to support NLP workloads
 
 ### Statistics
 
