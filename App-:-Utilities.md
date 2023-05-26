@@ -52,7 +52,18 @@ The package provides a consistent and common structure for all clustering catego
 Dimensionality Reduction (dimreduc)
 
 ### NatLang
-Natural Language (NatLang) Processing (NLP) workloads.
+Natural Language (NatLang) related workloads. It inherits Natural Language Processing (NLP) and Natural Language Generation (NLG) functions. It primary extends:
+```
+    from sentence_transformers import SentenceTransformer, util
+    from nltk.corpus import stopwords
+    from nltk import trigrams, bigrams, edit_distance
+    from collections import Counter
+    from difflib import SequenceMatcher
+    import re
+```
+
+#### NLP
+The package offers 
 
 ### Statistics
 
