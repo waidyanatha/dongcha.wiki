@@ -3,11 +3,13 @@ The app modules follow a strict structure. Developers must follow the structure 
 
 # App Hierarchy
 
-| app | -- has -- | module:entities | -- have -- | functional:packages |
+| app | -- has -- | modules | -- with -- |entities | -- that have -- | packages | -- performing -- |functions |
 
-App |<br>
------- Module:Entities |<br>
------------------------------ Functional:Packages<br>
+App [rezaware (base), mining, wrangler, visuals] |<br>
+------ Modules |<br>
+------------ Entities |<br>
+------------------ Packages |<br>
+----------------------------- Functional [classes]:<br>
 
 ## Structure 
 An entity folder embedded inside the app/modules folder holds a set of functional packages specific to that entity. For example, ``` wrangler/modules/ota/scraper ``` defines the _Online-Travel-Agency_ (OTA) related functionality for housing classes (or packages) of _scraper_ functions for scraping OTA website data. Central to configuring a particular app's environment variables is the ___app.cfg___ file and the ___rezaware.py___ class.
