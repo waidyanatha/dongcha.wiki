@@ -15,7 +15,7 @@ The realm has mandatory and optional key values. _**Note**_    all values are re
 1. _sector_ - [optional] a unique identifier that may relate to the sector the or class of data 
    * e.g., "sector" : 'Transport'
    * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database name; unless otherwise, specified.
-1._entity_ - [mandatory] a unique identifier that may relate to a functional entity of the class or module
+1. _entity_ - [mandatory] a unique identifier that may relate to a functional entity of the class or module
    * e.g., "entity" : 'Airline',
    * The lowercase value is used as leading prefix of the NoSQL database collection name.
 1. _function_ - [optional] a unique identifier that may relate to the function (scope) the data realm offers
