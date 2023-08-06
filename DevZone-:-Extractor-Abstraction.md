@@ -4,6 +4,7 @@ The extractor module is specific to data extraction from exterior data sources. 
 1. read a realm and context specific data feed URI from the module and entity specific NoSQL DB
 1. construct a list of data feeds using a dictionary of parameters to insert parametric values into the query placeholders
 1. execute the data feeds to retrieve the data through scrapping, api calls, or direct url-based downloads
+1. convert the data received data into a desired data type object such as _DataFrame_ (spark), _DataFrame_ (pandas), _array_, _list_, _dict_, or _string_
 
 ## Data Model
 The data follows a structure of JSON or DICT. The data model builds on the concepts or a _**Source**_, **Realm**_, _**Context**_, _**URI**_, and _**Get**_ key/value pair elements. See Appendix A for an example.
@@ -12,36 +13,62 @@ The data follows a structure of JSON or DICT. The data model builds on the conce
 
 A UUID assigned by the NoSQL DB for the respective data feed. It is an [hexadecimal string constructed by the NoSQL engine](https://www.softwaretestinghelp.com/mongodb/objectid-mongodb/) using the ```ObjectID()``` feature. You may use the same method to define an ObjID; else will be **automatically created at the time of inserting the data feed into the NoSQL DB**.
 
+#### Example
+```
+    "_id" : ObjectId("638740c7d8ab1a48899bea90")
+```
+
 ### Source
-Mainly defines information about the data source. One such is the data _owner_ and additional elements describing the effective dates of the valid data retrieved from the data feed. Use this section to include a dictionary of key value pairs to describe any qualifying and identifying information about the data source.
+Mainly defines information about the data source. Use this section to include a dictionary of key value pairs to describe any qualifying and restrictions about the data source. Such information might be about the: 
+1. _owner_ describing the data owner and with whom the contract (if any) for getting permission to retrieve data
+1. _supplier_ who actually makes the data available for us to extract the data
+1. _dates_ describing the effective dates of the valid data retrieved from the data feed. 
+1. _contract_ information that might indicate any contractual time-period for keeping the data (e.g., [privacy data limitation](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/the-principles/storage-limitation/) ). 
 
 #### Example
 ```
         "source" : {
-            "owner" : "kayak.com",   # data ownser unique identifier (i.e., legal entity name)
+            "owner" : "Expedia",   # data ownser unique identifier (i.e., legal entity name)
+            "supplier" : 'kayak.com'
             "dates": {
                 "activated" :'2023-07-07', # optional date the data source is active
-                "expires":'2024-0706',     # and inactive period
-            }},
-
+                "expires":'2024-07-06',     # and inactive period
+            },
+            "contract" : {
+                "anonymize":{
+                    "protocol" : 'SHA256',
+                    "attributes":['first_name','last_name','address'],
+                }, 
+                "from_date":'2023-08-01',
+                "to_date" : '2023-09-30',
+            }
+        }
 ```
 
 ### Realm
-The realm is mandatory and optional key values. _**Note**_    all values are restricted to alpha numeric values and any special characters will be stripped off
-1. _name_ - [mandatory] a unique identifier that may relate to a functional class or module
-   * e.g., "name" : 'OTA'. 
+The realm has a mandatory set of key/value pairs. These key/values are made use in generating the DB name and Collection name to store the data feeds as documents.
+
+_**Note**_    all values are restricted to alpha numeric values and any special characters will be stripped off
+
+1. _module_ - a distinct string that is relate to a functional class or module that the data feed, primarily, was introduced and utilized
+   * e.g., ```"module" : 'OTA'```. 
    * The lowercase value is used as the leading prefix of the NoSQL database name; unless otherwise, specified with an alternate database name
-1. _sector_ - [optional] a unique identifier that may relate to the sector the or class of data 
-   * e.g., "sector" : 'Transport'
+1. _entity_ - a distinct string that may relate to the sector or class of data 
+   * e.g., "entity" : 'Transport'
    * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database name; unless otherwise, specified.
-1. _entity_ - [mandatory] a unique identifier that may relate to a functional entity of the class or module
-   * e.g., "entity" : 'Airline',
+1. _package_ - a distinct string that may relate to a functional class of the module and entity
+   * e.g., "package" : 'Airline',
    * The lowercase value is used as leading prefix of the NoSQL database collection name.
-1. _function_ - [optional] a unique identifier that may relate to the function (scope) the data realm offers
+1. _function_ - a distinct string that may relate to the function (scope) associated with the package class
    * e.g., "function":'Booking',
-1. _supplier_ - [optional] a unique identifier that relates to the name of the data supplier
-   * e.g., "supplier":'kayak'
-   * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database collection
+
+### Context
+
+
+### URI
+
+
+### Get
 
 # Appendix A - Example Feed Dictionary
 
