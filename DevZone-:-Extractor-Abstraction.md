@@ -6,6 +6,8 @@ The extractor module is specific to data extraction from exterior data sources. 
 1. _read_ the data using the data feeds information through scrapping, api calls, or direct url-based downloads
 1. convert the data received data into a desired data type object such as _DataFrame_ (spark), _DataFrame_ (pandas), _array_, _list_, _dict_, or _string_
 
+# Specifications
+
 ## Data Model
 The data follows a structure of JSON or DICT. The data model builds on the concepts or a _**Source**_, **Realm**_, _**Context**_, _**URI**_, and _**Get**_ key/value pair elements. See Appendix A for an example.
 
@@ -51,8 +53,10 @@ A dictionary of, optional, key/value pairs to categorize the data feed. This tax
 #### Example
 ```
         "context": {
-            "summary":'scraping kayak.com airline booking data for HERO', # any set of key value pairs to
-            "country":'canada',"scope" : 'national',   # describe, identify, and distinguish the data feed
+            "summary":'scraping kayak.com airline booking data for HERO',
+            "country":'any',
+            "destination":'any',
+            "origin" : 'any'
             }
 ```
 
@@ -115,6 +119,30 @@ Characterizes the behavior for receiving the data
             "object":'json'
         } 
 ```
+
+## Package Functions
+The package specification describes the class of functions to use in:
+1. writing data feed information
+1. getting data feed information
+1. building data feeds with parametric values
+1. reading data for each of the feeds
+1. converting to a data type object
+
+### write feed information to db
+```
+    write_feeds_to_nosql(
+        feed_list:list = [],   # provide a non-empty list of dictionaries comprising source, realm, context, uri, and get dictionaries
+        **kwargs,   # optional for changing the default behavior of the function (see function description in code)
+    ) -> list:
+```
+
+* feed_list must comply with the data model
+* returns a list of dictionaries comprising NoSQL database and collection names to which the data feeds were saved
+
+### get feed information from db
+
+
+
 
 # Appendix A - Example Feed Dictionary
 
