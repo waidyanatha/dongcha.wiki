@@ -148,8 +148,8 @@ The package specification describes the class of functions to use in:
         context={},
         **kwargs,
     ) -> list:
-
 ```
+
 * _**db_name**_ [mandatory] the non-empty precise database name to search the list of collections and documents
 * _**coll_list**_ [optional] a list of non-empty precise collection names, else define substring in kwargs; otherwise feed information from all collections in the database will be read
 * _**realm**_ [optional] list of dictionaries comprising module, entity, package, function key/value pairs to further filter the retrieved documents by those values
