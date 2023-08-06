@@ -1,9 +1,9 @@
 # Introduction
 The extractor module is specific to data extraction from exterior data sources. It utilizes the sparkNoSQLwls to store and retrieve data feed information. An object may use the read and write functions to interact with the nosql database to:
-1. write (insert or update) a new realm and context specific data feed URI to an module and entity specific NoSQL DB
-1. read a realm and context specific data feed URI from the module and entity specific NoSQL DB
-1. construct a list of data feeds using a dictionary of parameters to insert parametric values into the query placeholders
-1. execute the data feeds to retrieve the data through scrapping, api calls, or direct url-based downloads
+1. _write_ (insert or update) a new realm and context specific data feed URI to an module and entity specific NoSQL DB
+1. _get_ a realm and context specific data feed URI from the module and entity specific NoSQL DB
+1. _build_ a list of data feeds using a dictionary of parameters to insert parametric values into the query placeholders
+1. _read_ the data using the data feeds information through scrapping, api calls, or direct url-based downloads
 1. convert the data received data into a desired data type object such as _DataFrame_ (spark), _DataFrame_ (pandas), _array_, _list_, _dict_, or _string_
 
 ## Data Model
@@ -57,7 +57,7 @@ A dictionary of, optional, key/value pairs to categorize the data feed. This tax
 ```
 
 ### Realm
-The realm has a mandatory set of key/value pairs. These key/values are made use in generating the DB name and Collection name to store the data feeds as documents.
+The realm has a set of predefined mandatory keys. The values, for each key, is made use in generating the DB name and Collection name to store the data feeds as documents.
 
 _**Note**_    all values are restricted to alpha numeric values and any special characters will be stripped off
 
@@ -75,7 +75,33 @@ _**Note**_    all values are restricted to alpha numeric values and any special 
    * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database collection name; unless otherwise, specified.
 
 ### URI
+The core information required for extracting the data. It has a set of predefined elements:
 
+1. _uri_ is a list comprising one or more dictionary of feeds
+    * e.g., ``` "uri" : [ { <first feed info block> }, { <second feed info block> }, ...,  { <last feed info block> } ] ```
+1. _urn_ [optional] and is usually defined by [IANA](https://www.iana.org/assignments/urn-namespaces/urn-namespaces.xhtml)
+1. _protocol_ defines whether it is _FTP_, _HTTP_, _HTTPS_, _telnet_, _scp_, and so on to apply any protocol specific login
+   * e.g., ``` https ```, the domain will be augmented with the prefix ``` https:\\ ```
+1. _domain_ specifies the URL or root directory absolute path
+   * e.g., ```kayak.com``` (excluding the protocol; else the protocol will be stripped before saving)
+1. _port_ [optional] define, if a port number is required to augment to the domain
+   * e.g., ```9090``` will be augmented to for _https://kayak.com:9090_
+1. _path_ [optional] define, if the domain requires extensions or the directory path relative to the root
+   * e.g., ```['flights','international']```, in the listed order, will be augmented the domain to form _https://kayak.com:9090/flights/international/
+1. _query_ comprises any parametric values to be used in filtering the data from the source
+   * _expression_ - defines the query with placeholders
+      * e.g., ```"expression":'{arrivalPort}-{departurePort}/{flightDate}/1adults?a&fs=cfc=1;bfc=1;transportation=transportation_plane'```
+   * _parameter_ set defines corresponding data types for the defined parameters
+      * e.g., 
+        ```
+          "parameter" :{
+              "arrivalPort" : 'string',
+              "departurePort":'string',
+              "flightDate" : 'date'
+            }
+        ```
+1. _framents_ are additional strings with preceeding # tags the define the page
+   * e.g., ```"fragment":'number'``` will augment the query string to form _https://kayak.com:9090/flights/#number```
 
 ### Get
 
