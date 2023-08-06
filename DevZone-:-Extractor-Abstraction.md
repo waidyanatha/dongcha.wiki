@@ -9,6 +9,7 @@ The extractor module is specific to data extraction from exterior data sources. 
 The data follows a structure of JSON or DICT. The data model builds on the concepts or a _**Source**_, **Realm**_, _**Context**_, _**URI**_, and _**Get**_ key/value pair elements. See Appendix A for an example.
 
 ### id
+
 A UUID assigned by the NoSQL DB for the respective data feed. It is an [hexadecimal string constructed by the NoSQL engine](https://www.softwaretestinghelp.com/mongodb/objectid-mongodb/) using the ```ObjectID()``` feature. You may use the same method to define an ObjID; else will be **automatically created at the time of inserting the data feed into the NoSQL DB**.
 
 ### Source
@@ -42,8 +43,8 @@ The realm is mandatory and optional key values. _**Note**_    all values are res
    * e.g., "supplier":'kayak'
    * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database collection
 
-
 # Appendix A - Example Feed Dictionary
+
 ```
 [
     {
