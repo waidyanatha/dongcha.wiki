@@ -28,7 +28,7 @@ Mainly defines information about the data source. Use this section to include a 
 #### Example
 ```
         "source" : {
-            "owner" : "Expedia",   # data ownser unique identifier (i.e., legal entity name)
+            "owner" : "Expedia",   # data owner unique identifier (i.e., legal entity name)
             "supplier" : 'kayak.com'
             "dates": {
                 "activated" :'2023-07-07', # optional date the data source is active
@@ -81,14 +81,14 @@ The core information required for extracting the data. It has a set of predefine
     * e.g., ``` "uri" : [ { <first feed info block> }, { <second feed info block> }, ...,  { <last feed info block> } ] ```
 1. _urn_ [optional] and is usually defined by [IANA](https://www.iana.org/assignments/urn-namespaces/urn-namespaces.xhtml)
 1. _protocol_ defines whether it is _FTP_, _HTTP_, _HTTPS_, _telnet_, _scp_, and so on to apply any protocol specific login
-   * e.g., ``` https ```, the domain will be augmented with the prefix ``` https:\\ ```
+   * e.g., ``` "protocol" : 'https'```, the domain will be augmented with the prefix ``` https:\\ ```
 1. _domain_ specifies the URL or root directory absolute path
-   * e.g., ```kayak.com``` (excluding the protocol; else the protocol will be stripped before saving)
+   * e.g., ```"domain" : 'kayak.com'``` (excluding the protocol; else the protocol will be stripped before saving)
 1. _port_ [optional] define, if a port number is required to augment to the domain
-   * e.g., ```9090``` will be augmented to for _https://kayak.com:9090_
+   * e.g., ```"port" : '9090'``` will be augmented to for ``` https://kayak.com:9090 ```
 1. _path_ [optional] define, if the domain requires extensions or the directory path relative to the root
-   * e.g., ```['flights','international']```, in the listed order, will be augmented the domain to form _https://kayak.com:9090/flights/international/
-1. _query_ comprises any parametric values to be used in filtering the data from the source
+   * e.g., ```"path" : ['flights','international']```, in the listed order, will be augmented the domain to form ```https://kayak.com:9090/flights/international/```
+1. _query_ [optional] comprises any parametric values to be used in filtering the data from the source
    * _expression_ - defines the query with placeholders
       * e.g., ```"expression":'{arrivalPort}-{departurePort}/{flightDate}/1adults?a&fs=cfc=1;bfc=1;transportation=transportation_plane'```
    * _parameter_ set defines corresponding data types for the defined parameters
@@ -100,10 +100,21 @@ The core information required for extracting the data. It has a set of predefine
               "flightDate" : 'date'
             }
         ```
-1. _framents_ are additional strings with preceeding # tags the define the page
-   * e.g., ```"fragment":'number'``` will augment the query string to form _https://kayak.com:9090/flights/#number```
+1. _framents_ are additional strings with preceding # tags the define the page
+   * e.g., ```"fragment":'number'``` will augment the query string to form ```https://kayak.com:9090/flights/#number```
 
 ### Get
+Characterizes the behavior for receiving the data
+1. _method_ for retrieving the data; such as _wget_, _beautifulsoup_, _scp_, and so on 
+1. _object_ defines the data type object; such as _json_, _csv_, _txt_, and so on
+
+#### Example
+```
+        "get":{
+            "method":'download',
+            "object":'json'
+        } 
+```
 
 # Appendix A - Example Feed Dictionary
 
