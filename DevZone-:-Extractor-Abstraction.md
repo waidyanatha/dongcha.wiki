@@ -157,6 +157,13 @@ The package specification describes the class of functions to use in:
 * _**kwargs**_ [optional]   # keys collection HASINNAME or DOCHASINNAME to filter the documents or collections by those values
 
 ### build data feeds with parametric values
+_**TBD**_
+
+### read data for each feed
+_**TBD**_
+
+### convert data to object
+_**TBD**_
 
 # Appendix A - Example Feed Dictionary
 
