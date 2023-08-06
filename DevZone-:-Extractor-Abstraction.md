@@ -104,7 +104,7 @@ The core information required for extracting the data. It has a set of predefine
               "flightDate" : 'date'
             }
         ```
-1. _framents_ are additional strings with preceding # tags the define the page
+1. _fragments_ are additional strings with preceding # tags the define the page
    * e.g., ```"fragment":'number'``` will augment the query string to form ```https://kayak.com:9090/flights/#number```
 
 ### Get
@@ -136,13 +136,27 @@ The package specification describes the class of functions to use in:
     ) -> list:
 ```
 
-* feed_list must comply with the data model
+* _**feed_list**_ must comply with the data model
 * returns a list of dictionaries comprising NoSQL database and collection names to which the data feeds were saved
 
 ### get feed information from db
+```
+    read_feeds_to_list(
+        db_name = 'string',
+        coll_list=[],
+        realm = [], 
+        context={},
+        **kwargs,
+    ) -> list:
 
+```
+* _**db_name**_ [mandatory] the non-empty precise database name to search the list of collections and documents
+* _**coll_list**_ [optional] a list of non-empty precise collection names, else define substring in kwargs; otherwise feed information from all collections in the database will be read
+* _**realm**_ [optional] list of dictionaries comprising module, entity, package, function key/value pairs to further filter the retrieved documents by those values
+* _**context**_ [optional] dict of key/value pairs to further filter the documents by the context values 
+* _**kwargs**_ [optional]   # keys collection HASINNAME or DOCHASINNAME to filter the documents or collections by those values
 
-
+### build data feeds with parametric values
 
 # Appendix A - Example Feed Dictionary
 
