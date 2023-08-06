@@ -45,25 +45,34 @@ Mainly defines information about the data source. Use this section to include a 
         }
 ```
 
+### Context
+A dictionary of, optional, key/value pairs to categorize the data feed. This taxonomy will be useful to programmatically filter the data feeds. While the _source_ informs about the data feed, this section is purely to provide a taxonomy for the business use cases.
+
+#### Example
+```
+        "context": {
+            "summary":'scraping kayak.com airline booking data for HERO', # any set of key value pairs to
+            "country":'canada',"scope" : 'national',   # describe, identify, and distinguish the data feed
+            }
+```
+
 ### Realm
 The realm has a mandatory set of key/value pairs. These key/values are made use in generating the DB name and Collection name to store the data feeds as documents.
 
 _**Note**_    all values are restricted to alpha numeric values and any special characters will be stripped off
 
 1. _module_ - a distinct string that is relate to a functional class or module that the data feed, primarily, was introduced and utilized
-   * e.g., ```"module" : 'OTA'```. 
+   * e.g., ```"module" : 'OTA'``` 
    * The lowercase value is used as the leading prefix of the NoSQL database name; unless otherwise, specified with an alternate database name
 1. _entity_ - a distinct string that may relate to the sector or class of data 
-   * e.g., "entity" : 'Transport'
+   * e.g., ```"entity" : 'Transport'```
    * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database name; unless otherwise, specified.
 1. _package_ - a distinct string that may relate to a functional class of the module and entity
-   * e.g., "package" : 'Airline',
+   * e.g., ```"package" : 'Airline'```
    * The lowercase value is used as leading prefix of the NoSQL database collection name.
-1. _function_ - a distinct string that may relate to the function (scope) associated with the package class
-   * e.g., "function":'Booking',
-
-### Context
-
+1. _function_ - a distinct string that may relate to the function (scope) associated with the package class; unless otherwise, specified.
+   * e.g., ```"function":'Booking'```
+   * The lowercase value is used as the subsequent prefix to the leading prefix of the NoSQL database collection name; unless otherwise, specified.
 
 ### URI
 
