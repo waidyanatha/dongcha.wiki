@@ -20,8 +20,8 @@ The package features include function to CRUD a database using two ways
 1. [APP.CFG settings](#Utils_APP.CFG_settings) must be defined with the necessary DATABASE section.
    a. If using cloud, then additional cloud service specific sections must be configured 
 1. _**Postgresql**_ instance
-   a. version >= 11.0 installation
-   a. In addition to default pg_admin user, another user account for the application must be registered with full CRUD privileges to all schemas and databases and must be registered in the APP.CFG file.
+   1. version >= 11.0 installation
+   1. In addition to default pg_admin user, another user account for the application must be registered with full CRUD privileges to all schemas and databases and must be registered in the APP.CFG file.
 1. _**BigQuery**_ - TBD
 
 # Utils APP.CFG settings
