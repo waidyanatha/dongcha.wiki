@@ -1,4 +1,4 @@
-``` from rezaware.etl.loader import sparkRDBMS ```
+``` from rezaware.etl.loader import sparkRDBM ```
 
 # Introduction
 
