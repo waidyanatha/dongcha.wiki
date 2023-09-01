@@ -1,6 +1,10 @@
 # Introduction
 
-__How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/master/utils/modules/etl/load/sparkFILEwls.py)
+__How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/main/modules/etl/loader/sparkSQLDB.py)
+
+### Current working RDBMS
+* PostgreSQL - all CRUD function working and tested
+* BigQuery - waiting for spark 3.4 connectors (jars) to be released
 
 The package builds on [pyspark database read/write](https://medium.com/@usmanazhar4/how-to-read-and-write-from-database-in-spark-using-pyspark-150d39cdbb72) features. Moreover, it is designed for spark partitions and [multi node implementation](https://omahony.id.au/tech/2021/06/12/Python-Spark-Postgres-Partitions.html). It supports any RDBMS such as Postgresql, MySQL, MS SQL Server, etc. It has been tested for _postgresql_. An implementation requires defining the:
 1. database connection parameters in the _utils config_ file; namely, ```app.cfg``` ```[DATABASE]``` section
@@ -12,6 +16,13 @@ The package features include function to CRUD a database using two ways
 1. _dbTable_ - defining the schema and table name
 1. _query_ - defining an SQL query; such as with multiple tables _join_ and _where_ statements
 
+# Prerequisites
+1. [APP.CFG settings](#Utils_APP.CFG_settings) must be defined with the necessary DATABASE section.
+   a. If using cloud, then additional cloud service specific sections must be configured 
+1. _**Postgresql**_ instance
+   a. version >= 11.0 installation
+   a. In addition to default pg_admin user, another user account for the application must be registered with full CRUD privileges to all schemas and databases and must be registered in the APP.CFG file.
+1. _**BigQuery**_ - TBD
 
 # Utils APP.CFG settings
 The necessary parameters for the two config sections are discussed below.
