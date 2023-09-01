@@ -1,3 +1,5 @@
+``` from rezaware.etl.loader import sparkRDBMS ```
+
 # Introduction
 
 __How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/main/modules/etl/loader/sparkSQLDB.py)
