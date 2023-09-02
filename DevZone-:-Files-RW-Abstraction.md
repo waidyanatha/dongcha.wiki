@@ -82,7 +82,7 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
         print(clsRW.storeData
 ```
 
-# Dependencies
+# Prerequisites
 
 The pyspark integration requires several ```.jar``` file for the implemented local, aws s3, and gcs read/write to work. 
 * These packages can be downloaded from the [https://mvnrepository.com/](Marven MVN Repository).
@@ -114,7 +114,20 @@ __Additionally__ the JAR files must be compatible with the Apache Spark installa
 ### Google-Storage
 Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleCloudDataproc/hadoop-connectors (github.com)](https://github.com/GoogleCloudDataproc/hadoop-connectors/tree/master/gcs).
 ```
-* gcs-connector-hadoop3-2.2.10.jar
+#### Install google cloud utilities
+
+* google-cloud-cli
+* google-cloud-sdk
+* gsutils
+
+simply execute ```supo apt instll -y google-cloud-cli google-cloud-sdk gsutils```
+
+#### JAR files required
+Follow the [google cloud instructions](https://cloud.google.com/dataproc/docs/concepts/connectors/cloud-storage). The jar files should be made available in your ```$SPARK_HOME/jars``` folder. The jar files, for the specific version, can be downloaded from [Maven](https://mvnrepository.com/) and [JARdownload](https://jar-download.com/) repositories.
+
+* gcs-connector-hadoop3-latest.jar
 * google-http-client-1.42.3.jar
 * google-api-client-2.1.1.jar
-```
+* Spark Hadoop 3.0 or latest 
+* avro-1.11.2.jar
+* antlr4-runtime-4.13.0.jar
