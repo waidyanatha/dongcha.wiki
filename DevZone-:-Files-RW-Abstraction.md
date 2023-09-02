@@ -29,7 +29,8 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
             'google-storage',# google cloud storage
         ]
 ```
-#### data types
+#### return data types
+By setting the _asType_ class property: ```self._asType```; the read file data will be returned in the specified data type. 
 ```
         self._asTypeList = [
             'STR',   # text string ""
@@ -48,16 +49,19 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
         # Get the storage mode
         _mode = clsRW.storeMode
 ```
+
 #### storeRoot
+It is either the root folder in the local-fs, bucket-name in AWS S3 and GCS.
+
 ```
         # Set the store root
-        clsRW.storeRoot = "/home/nuwan/workspace/rezaware"
+        clsRW.storeRoot = "/home/USER/workspace/rezaware"
         #
         # OR for AWS Bucket
-        clsRW.storeRoot = "rezaware-wrangler-source-code"
+        clsRW.storeRoot = "MY-BUCKET-NAME"
         #
-        # Get the store root
-        _data_root = clsRW.storeRoot
+        # Get the store root will display the current set root
+        clsRW.storeRoot
 ```
 
 #### Read a file
@@ -83,6 +87,8 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
 ```
 
 # Prerequisites
+
+* running version of Spark Hadoop 3.0 or latest  with pyspark
 
 The pyspark integration requires several ```.jar``` file for the implemented local, aws s3, and gcs read/write to work. 
 * These packages can be downloaded from the [https://mvnrepository.com/](Marven MVN Repository).
@@ -114,6 +120,7 @@ __Additionally__ the JAR files must be compatible with the Apache Spark installa
 ### Google-Storage
 Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleCloudDataproc/hadoop-connectors (github.com)](https://github.com/GoogleCloudDataproc/hadoop-connectors/tree/master/gcs).
 ```
+
 #### Install google cloud utilities
 
 * google-cloud-cli
@@ -123,11 +130,11 @@ Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleClo
 simply execute ```sudo apt instll -y google-cloud-cli google-cloud-sdk gsutils```
 
 #### JAR files required
+
 Follow the [google cloud instructions](https://cloud.google.com/dataproc/docs/concepts/connectors/cloud-storage). The jar files should be made available in your ```$SPARK_HOME/jars``` folder. The jar files, for the specific version, can be downloaded from [Maven](https://mvnrepository.com/) and [JARdownload](https://jar-download.com/) repositories.
 
 * gcs-connector-hadoop3-latest.jar
 * google-http-client-1.42.3.jar
 * google-api-client-2.1.1.jar
-* Spark Hadoop 3.0 or latest 
 * avro-1.11.2.jar
 * antlr4-runtime-4.13.0.jar
