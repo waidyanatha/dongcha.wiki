@@ -120,7 +120,7 @@ Refer to GitHub for more details. [hadoop-connectors/gcs at master · GoogleClo
 * google-cloud-sdk
 * gsutils
 
-simply execute ```supo apt instll -y google-cloud-cli google-cloud-sdk gsutils```
+simply execute ```sudo apt instll -y google-cloud-cli google-cloud-sdk gsutils```
 
 #### JAR files required
 Follow the [google cloud instructions](https://cloud.google.com/dataproc/docs/concepts/connectors/cloud-storage). The jar files should be made available in your ```$SPARK_HOME/jars``` folder. The jar files, for the specific version, can be downloaded from [Maven](https://mvnrepository.com/) and [JARdownload](https://jar-download.com/) repositories.
