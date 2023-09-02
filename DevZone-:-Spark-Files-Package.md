@@ -8,20 +8,9 @@ The abstraction allows for seamlessly reading and writing unstructured data from
 
 One must define the storage mode (e.g., 'LOCAL-FS', 'AWS-S3-Bucket') the root path or name (e.g. AWS S3 Bucket Name or absolute path to the main rezaware folder: /home/username/rezaware/). Thereafter, data can be retrieved from any relative folder path (or AWS S3 Key) that is converted into a desired data type (e.g. DICT, TEXT, PANDAS, and so on). 
  
-# Folder Structure
-
-The folder structure for data follows the same as the modules. Simply replace the ___modules___ folder with ___data___. This makes it easy to manage and reference module-entity and function-package specific the data. This level of abstraction allows for implementing a common framework across all apps, module-entity, and function-package reads and writes. For example:
-```
-## folder path to entity = ota and function = scraper
-wrangler/data/ota/scaper
-```
-
-# filesRW.py
-Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. It is designed to offer transparency to data read/write from folders and files that are stored in the cloud or local/remote machine's file system.
-
-## How to use it
-### Currently supported
-#### Storage modes
+# How to use it
+## Currently supported
+### Storage modes
 ```
         self._storeModeList = [
             'local-fs',      # local hard drive on personal computer
@@ -29,7 +18,7 @@ Central to data read and write is the ```utils/modules/etl/load/filesRW.py```. I
             'google-storage',# google cloud storage
         ]
 ```
-#### return data types
+### return data types
 By setting the _asType_ class property: ```self._asType```; the read file data will be returned in the specified data type. 
 ```
         self._asTypeList = [
@@ -42,7 +31,7 @@ By setting the _asType_ class property: ```self._asType```; the read file data w
             'SPARK',  # spark dataframe
         ]   # list of data types to convert content to
 ```
-#### storeMode
+### storeMode
 ```
         # Set the storage mode
         clsRW.storeMode = "LOCAL-FS"
@@ -50,7 +39,7 @@ By setting the _asType_ class property: ```self._asType```; the read file data w
         _mode = clsRW.storeMode
 ```
 
-#### storeRoot
+### storeRoot
 It is either the root folder in the local-fs, bucket-name in AWS S3 and GCS.
 
 ```
@@ -64,7 +53,7 @@ It is either the root folder in the local-fs, bucket-name in AWS S3 and GCS.
         clsRW.storeRoot
 ```
 
-#### Read a file
+### Read a file
 ```
         # to receive the data as a pandas dataframe
         __as_type__ = "PANDAS"
