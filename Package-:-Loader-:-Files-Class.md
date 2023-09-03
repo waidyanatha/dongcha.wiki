@@ -126,4 +126,4 @@ Follow the [google cloud instructions](https://cloud.google.com/dataproc/docs/co
 * google-http-client-1.42.3.jar
 * google-api-client-2.1.1.jar
 * avro-1.11.2.jar
-* antlr4-runtime-4.13.0.jar
+* antlr4-runtime-4.9.3.jar (need matching version for your instance)
