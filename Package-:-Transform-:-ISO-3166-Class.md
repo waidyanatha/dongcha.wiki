@@ -22,6 +22,7 @@ Augments columns with the requested ISO codes.
    * indicate the the requested _**TRANSFORMATION**_ with a dictionary; where the _key_: _**ALPHA2**_, _**ALPHA2**_, _**UN**_, _**CODE**_ is the transformation and the _value_ is the return results column name 
 * Example:
 ```
+  t_iso={   
      "COUNTRY": {
          "ATTRNAME" : 'the_country',
          "TRANSFORM" : {
@@ -30,6 +31,7 @@ Augments columns with the requested ISO codes.
              "UN" : 'country_un_code'
          }
      },
+  }
 ```
 * Return the results in the columns (if specified, else in default columns)
 ```
