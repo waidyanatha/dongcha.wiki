@@ -1,6 +1,7 @@
 # Getting Started
 
 The section describes the basic steps for getting started. Given that rezaware is built on Apache Spark for structured and non-structured data platforms with Python supported libraries, the steps are:
+
 1. Installing the **Prerequisites**
 1. **Starting** a new rezaware project
 1. Setting up the **app.cfg** configuration files 
