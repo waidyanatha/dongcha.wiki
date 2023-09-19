@@ -1,16 +1,18 @@
 # Getting Started
 
 The section describes the basic steps for getting started. Given that rezaware is built on Apache Spark for structured and non-structured data platforms with Python supported libraries, the steps are:
-1. **Starting** a new rezaware project
 1. Installing the **Prerequisites**
-1. 
+1. **Starting** a new rezaware project
+1. Setting up the **app.cfg** configuration files 
 
 # Prerequisites
 Current rezaware, depending on the modules used, require [Apache Spark](https://spark.apache.org/), [MongoDB community edition](https://www.mongodb.com/try/download/community-edition), and 9PostgreSQL with PostGIS[(https://postgis.net/). Furthermore, rezaware supports working with localhost, [Amazon Web Services](https://aws.amazon.com/), and [Google Cloud Computing](https://cloud.google.com/) 
 
 ## Apache Spark
 
-Specifically uses pyspark
+We specifically uses [pyspark](https://sparkbyexamples.com/pyspark-tutorial/). Pyspark is not included in the requirements.txt file because when you install Apache Spark and set ``findspark()``` library, it will automatically detect to run between python and py4j class functions for you. At the time of writing these instructions, rezaware was developed and tested with _**apache spark version 3.4**_. 
+
+1. 
 
 ## Starting a New Project
 1. Create an empty git repository with the a desired project name; e.g., __MyNewProj__ . 
