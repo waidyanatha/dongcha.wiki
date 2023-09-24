@@ -9,6 +9,8 @@ The section describes the basic steps for getting started. Given that rezaware i
 # Prerequisites
 Current rezaware, depending on the modules used, require [Apache Spark](https://spark.apache.org/), [MongoDB community edition](https://www.mongodb.com/try/download/community-edition), and 9PostgreSQL with PostGIS[(https://postgis.net/). Furthermore, rezaware supports working with localhost, [Amazon Web Services](https://aws.amazon.com/), and [Google Cloud Computing](https://cloud.google.com/) 
 
+```git clone --recurse-submodules --remote-submodules <repo-URL>```
+
 ## Apache Spark
 
 We specifically uses [pyspark](https://sparkbyexamples.com/pyspark-tutorial/). Pyspark is not included in the requirements.txt file because when you install Apache Spark and set ``findspark()``` library, it will automatically detect to run between python and py4j class functions for you. At the time of writing these instructions, rezaware was developed and tested with _**apache spark version 3.4**_. 
