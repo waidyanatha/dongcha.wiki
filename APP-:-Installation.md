@@ -19,16 +19,20 @@ Follow these instructions to [install apache spark 3.4 with java openJDK](https:
 
 1. Follow the instructions to [download apache spark 3.4.1](https://spark.apache.org/downloads.html). Be sure to select version 3.4.1 in the** Choose a Spark release drop down**.
    * A more reliable download: ```wget https://dlcdn.apache.org/spark/spark-3.4.1/spark-3.4.1-bin-hadoop3.tgz``` 
-   * untar the compressed file: ```tar xvf spark-3.4.1-bin-hadoop3.tgz```
-   * rename the folder ```mv spark-3.4.1-bin-hadoop3 spark_hadoop_3```
-   * move to _/opt/_ folder: ```sudo mv spark_hadoop_3 /opt/```
-   * copy essential jar files into $SPARK_HOME/jars/ ```cp HERO/defaults/jars/*.jar $SPARK_HOME/jars/
-   * set the environment variables 
    * You may try the latest version but then you will need to ensure the respective supporting jar files and drivers are installed.
-1. Extract and move the entire folder to directory of choice. Typically, we place it in the ```/opt/``` folder. Also rename the folder to a shorted name like ```spark_hadoop_3.4```. This would also be the value of your ```$SPARK_HOME``` environment variable. 
-1. Since spark is built on Java, you will need Java running on your machine. To be safe, install Java sdk and jre. Current rezaware spark is working with openJDK version 16. [You can follow the same instructions written for openJDK version 17](https://linux.how2shout.com/steps-to-install-openjdk-17-ubuntu-linux-such-as-22-04-or-20-04/) on Unbuntu 22.04 but **change the digits 17 to 16** to get openJDK version 16 running.
+1. Extract and move the entire folder to directory of choice. 
+   * untar the compressed file: ```tar xvf spark-3.4.1-bin-hadoop3.tgz```
+1. Also rename the folder to a shorted name like ```spark_hadoop_3.4```.
+   * rename the folder ```mv spark-3.4.1-bin-hadoop3 spark_hadoop_3```
+1. Typically, we place it in the ```/opt/``` folder.
+   * move to _/opt/_ folder: ```sudo mv spark_hadoop_3 /opt/```
+1. This would also be the value of your ```$SPARK_HOME``` environment variable ($SPARK_HOME='/opt/spark_hadoop_3/'). 
+1. Since spark is built on Java, you will need Java running on your machine. 
+   * To be safe, install Java sdk and jre ```java --version```. 
+   * Current rezaware spark is working with openJDK version 16. [You can follow the same instructions written for openJDK version 17](https://linux.how2shout.com/steps-to-install-openjdk-17-ubuntu-linux-such-as-22-04-or-20-04/) on Unbuntu 22.04 but **change the digits 17 to 16** to get openJDK version 16 running. **CHANGE 17 to 16** to get rezaware tested version. 
 1. Be sure to install ```findpyspark``` otherwise, the class functions will complain that the are unable to find pyspark. 
 1. Additionally you may need ```postgresql-42.6.0.jar``` in your ```$SPARK_HOMe/jars/``` folder. You may copy from any jar file repository like [Maven JAR repo](https://mvnrepository.com/artifact/org.postgresql/postgresql/42.6.0)
+   * copy essential jar files into $SPARK_HOME/jars/ ```cp HERO/defaults/jars/*.jar $SPARK_HOME/jars/
 
 ## Starting a New Project
 1. Create an empty git repository with the a desired project name; e.g., __MyNewProj__ . 
