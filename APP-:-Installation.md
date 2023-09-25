@@ -37,7 +37,7 @@ Follow these instructions to [install apache spark 3.4 with java openJDK](https:
 ## MongoDB Community Edition
 
 1. Install 4.4 community edition
-   * follow these instructions
+   * follow these instructions [to install on ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-mongodb-on-ubuntu-20-04)
    * may have to resolve [Depends: libssl1.1 (>= 1.1.0) but it is not installable error](https://stackoverflow.com/questions/73656873/unable-to-install-mongodb-in-ubuntu-22-04-mongodb-org-libssl1-1)
       * ```sudo wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb```
       * ```sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb```
