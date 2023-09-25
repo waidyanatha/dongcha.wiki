@@ -34,6 +34,13 @@ Follow these instructions to [install apache spark 3.4 with java openJDK](https:
 1. Additionally you may need ```postgresql-42.6.0.jar``` in your ```$SPARK_HOMe/jars/``` folder. You may copy from any jar file repository like [Maven JAR repo](https://mvnrepository.com/artifact/org.postgresql/postgresql/42.6.0)
    * copy essential jar files into $SPARK_HOME/jars/ ```cp HERO/defaults/jars/*.jar $SPARK_HOME/jars/
 
+## MongoDB Community Edition
+1. Install 4.4 community edition
+   * follow these instructions
+   * may have to resolve [Depends: libssl1.1 (>= 1.1.0) but it is not installable error](https://stackoverflow.com/questions/73656873/unable-to-install-mongodb-in-ubuntu-22-04-mongodb-org-libssl1-1)
+      * ```sudo wget http://archive.ubuntu.com/ubuntu/pool/main/o/openssl/libssl1.1_1.1.1f-1ubuntu2_amd64.deb```
+      * ```sudo dpkg -i libssl1.1_1.1.1f-1ubuntu2_amd64.deb```
+
 ## Starting a New Project
 1. Create an empty git repository with the a desired project name; e.g., __MyNewProj__ . 
    * Presupose that you have [git installed and initialized]([https://phoenixnap.com/kb/how-to-install-git-on-ubuntu](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)) on your computer.
