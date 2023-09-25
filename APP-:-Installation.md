@@ -35,6 +35,7 @@ Follow these instructions to [install apache spark 3.4 with java openJDK](https:
    * copy essential jar files into $SPARK_HOME/jars/ ```cp HERO/defaults/jars/*.jar $SPARK_HOME/jars/
 
 ## MongoDB Community Edition
+
 1. Install 4.4 community edition
    * follow these instructions
    * may have to resolve [Depends: libssl1.1 (>= 1.1.0) but it is not installable error](https://stackoverflow.com/questions/73656873/unable-to-install-mongodb-in-ubuntu-22-04-mongodb-org-libssl1-1)
