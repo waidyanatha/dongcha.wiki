@@ -45,7 +45,7 @@ Follow these instructions to [install apache spark 3.4 with java openJDK](https:
 1. Now clone and initialize rezaware platform as a [submodule](https://github.blog/2016-02-01-working-with-submodules/)
    * ```git submodule add -b main https://github.com/waidyanatha/rezaware.git rezaware```
    * ```git submodule init```; will copy the mapping from the .gitmodules file into the local _./.git/config_ file
-1. (Recommended) you may also consider [setting up an Anaconda environment](https://salishsea-meopar-docs.readthedocs.io/en/latest/work_env/python3_conda_environment.html) with __python-3.8.10__ to avoid any distutils issues.
+1. (Recommended) you may also consider [installing](https://linuxize.com/post/how-to-install-anaconda-on-ubuntu-20-04/) and [setting up an Anaconda environment](https://salishsea-meopar-docs.readthedocs.io/en/latest/work_env/python3_conda_environment.html) with __python-3.8.10__ to avoid any distutils issues.
    * create a new environment using the _requirements.txt_ file that is in the _rezaware_ folder:
       - ```conda create --name rezenv python=3.8.10 --file requirements.txt```
    * Thereafter, check if all packages, listed in requirements.txt was installed
