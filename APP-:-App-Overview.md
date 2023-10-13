@@ -1,11 +1,10 @@
-# rezWARE APPs
+# rezAWARE APPs
 
-## There are five key apps:
-1. Utils - a standard and reusable set of abstract classes and methods that support other apps  
-1. Mining - applies various AI/ML models on the curated data to generate warehouses
-1. Visualization - analytic tools and objects for visualizing the curated data 
-1. Wrangler - the leading ETL facilitator for retrieving and extending data for analytics
-1. Datamart - for external entities to integrate into the rezaware offered curated data streams
+Apps are components of the [data as a product architecture](https://www.datamesh-architecture.com/data-product-canvas). There are three key apps that can be implemented to generate data science software services; namely,:
+
+1. Wrangler - the leading ETL facilitator for retrieving, transforming, and extending archived data for analytics
+1. Mining - applies the AI/ML models on the curated data for generating warehouses
+1. Visualization - analytic tools and objects for visualizing the warehouse data 
 
 ### Additionally there are the:
 * INSTALLER - that house the setup scripts
