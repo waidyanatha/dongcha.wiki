@@ -49,12 +49,14 @@ Set and Get reference data as a apache spark dataframe. A typical dataframe hold
 A class function for retrieving a ```realm``` and ```category``` specific reference data from storage.
 
 ```
-## returns a spark dataframe
 get_reference(
     realm: str = None,
     category:str=None,
     **kwargs
 )
 ```
+
+* returns a spark dataframe (self._data is set with the newly filtered dataset)
 * retrieve all the reference data and then filter by the realm and category, if specified
+
 ## Import into DB
