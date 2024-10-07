@@ -1,1 +1,1 @@
-_Copyrights @ 2023 Reservation Gateway (Private) Limited, all rights reserved_
+_Rezaware abstract BI augmented AI/ML entity framework © 2022 by[ Nuwan Waidyanatha ](https://www.linkedin.com/in/waidyanatha/)is licensed under Creative Commons Attribution 4.0 International_
