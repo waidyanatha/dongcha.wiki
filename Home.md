@@ -1,11 +1,11 @@
-# Ars - Insight-Crafting Application
+# ARS: insights-crafting platform
 
-Ars means “art”, “skill”, or “craft”, in Latin. In the context of __crafting insights__, ars refers to the skillful application of intellectual or analytical abilities to gain deeper understanding or perception in various fields, such as:
+Ars means “art”, “skill”, or “craft”, in Latin. In the context of __crafting insights__, ars refers to the skillful application of intellectual or analytical abilities to gain deeper understanding or perception in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
 * Critical thinking and problem-solving
 * Data analysis and interpretation
 * Conceptual modeling and simulation
 * Argumentation and persuasion
-In these contexts, ars embodies the idea of mastering a craft or skill, allowing individuals to develop expertise and produce high-quality insights for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness). The platform - developed on the principles of perceiving the data, and comprehending the information to make sense for projecting the future status. It is an enterprise solution for building and deploying machine learning full-stack solutions.
+It is built on the principles of perceiving the data, and comprehending the information to make sense for projecting the future status. Essentially an Apache Spark and agnostic development platform for enterprise serving AI/ML and augmented BI full-stack solutions.
 * _Descriptive_ - what is happening?
 * _Diagnostic_ - why is it happening?
 * _Predictive_ - What is likely to happen?
