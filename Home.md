@@ -5,7 +5,9 @@ Ars means “art”, “skill”, or “craft”, in Latin. In the context of __
 * Data analysis and interpretation
 * Conceptual modeling and simulation
 * Argumentation and persuasion
+
 It is built on the principles of perceiving the data, and comprehending the information to make sense for projecting the future status. Essentially an Apache Spark and agnostic development platform for enterprise serving AI/ML and augmented BI full-stack solutions.
+
 * _Descriptive_ - what is happening?
 * _Diagnostic_ - why is it happening?
 * _Predictive_ - What is likely to happen?
