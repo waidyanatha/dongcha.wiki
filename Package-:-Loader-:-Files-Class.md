@@ -19,6 +19,26 @@ One must define the storage mode (e.g., 'LOCAL-FS', 'AWS-S3-Bucket') the root pa
         jar_dir=None,
     )
 ``` 
+## Read a File
+### Single CSV file
+```
+    options = {
+        "inferSchema":True,
+        "header":True,
+        "delimiter":","
+    }
+
+    sdf=clsFile.read_files_to_dtype(
+        as_type = "SPARK",      # optional - define the data type to return
+        folder_path="mining/data/budget/",  # optional - relative path, w.r.t. self.storeRoot
+        file_name="ad_account_cluster.csv",  # optional - name of the file to read
+        file_type=None,  # optional - read all the files of same type
+        **options,
+    )
+    print("Loaded %d rows" % sdf.count())
+    sdf.printSchema()
+```
+
 ## Currently supported
 ### Storage modes
 ```
