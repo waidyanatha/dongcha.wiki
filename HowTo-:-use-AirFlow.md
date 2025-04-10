@@ -41,8 +41,8 @@ Directed Acyclic Graph (DAG) files define the scheduled tasks to be performed by
 #### Our own python packages
 ```
 ### inhouse libraries to initialize, extract, transform, and load
-    sys.path.insert(1,"/home/nuwan/workspace/rezaware/")
-    import rezaware as reza
+    sys.path.insert(1,"/home/nuwan/workspace/dongcha/")
+    import dongcha as reza
     from wrangler.modules.ota.scraper import propertyScrapers as ps #, scraperUtils as otasu
     from utils.modules.etl.load import sparkwls as spark
 ```
