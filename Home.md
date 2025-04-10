@@ -14,7 +14,7 @@ It is an Object Relational Mapping (ORM) designed to manage data and model pipel
 * _Prescriptive_ - what might be done?
 * _Cognitive_ - what is the behavior?
 
-Dòngchá will support an organization to mature from [descriptive to cognitive analytics](https://swifterm.com/the-difference-between-descriptive-diagnostic-predictive-and-cognitive-analytics/). For such data being the key ingredient, the Ars core components offer:
+Dòngchá will support an organization to mature from [descriptive to cognitive analytics](https://swifterm.com/the-difference-between-descriptive-diagnostic-predictive-and-cognitive-analytics/). For such data being the key ingredient, the dongcha core components offer:
 1. _Wrangler_ - ETL pipelines
 1. _Mining_ - Statistical. Artificial Intelligence (AI), and Machine Learning (ML) modelling
 1. _Visuals_ - warehouses and interactive dashboards with visual analytics for Business Intelligence (BI)
