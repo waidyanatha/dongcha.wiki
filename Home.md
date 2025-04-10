@@ -1,6 +1,6 @@
-# ARS: insights-crafting platform
+# Dongcha: insights-crafting platform
 
-Ars is a catalyst to the skillful application of intellectual or analytical abilities (the 'art') to gain deeper understanding or perception (the 'craft') in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
+洞察 (Dòngchá): 洞 (dòng) – meaning "deep" or "penetrating" and 察 (chá) – meaning "to observe" or "to examine". Together, 洞察 (dòngchá) conveys the idea of keen observation is a catalyst to the skillful application of intellectual or analytical abilities (the 'art') to gain deeper understanding or perception (the 'craft') in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
 * Critical thinking and problem-solving
 * Data analysis and interpretation
 * Conceptual modeling and simulation
