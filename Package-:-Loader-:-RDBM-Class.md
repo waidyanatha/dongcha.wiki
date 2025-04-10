@@ -1,8 +1,8 @@
-``` from rezaware.etl.loader import sparkRDBM ```
+``` from dongcha.etl.loader import sparkRDBM ```
 
 # Introduction
 
-__How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/rezaware/blob/main/modules/etl/loader/sparkSQLDB.py)
+__How to use the__ [Utils app, ETL module Loader package sparkDBwls.py](https://github.com/waidyanatha/dongcha/blob/main/modules/etl/loader/sparkSQLDB.py)
 
 ### Current working RDBMS
 * PostgreSQL - all CRUD function working and tested
