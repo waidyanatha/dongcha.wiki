@@ -1,4 +1,4 @@
-# rezAWARE APPs
+# Dongcha APPs
 
 Apps are components of the [data as a product architecture](https://www.datamesh-architecture.com/data-product-canvas). There are three key apps that can be implemented to generate data science software services; namely,:
 
@@ -8,9 +8,9 @@ Apps are components of the [data as a product architecture](https://www.datamesh
 
 ### Additionally there are the:
 * INSTALLER - that house the setup scripts
-* README - with a quick intro to rezaware and installation instructions
+* README - with a quick intro to dongcha and installation instructions
 * requirements.tx - with the necessary and sufficient libraries
-* rezaware.py - the main set of classes for configuring and initializing an instance
+* dongcha.py - the main set of classes for configuring and initializing an instance
 
 ## Each app follows a common structure with:
 * Modules - that are domain and sector-specific packages with classes and methods
