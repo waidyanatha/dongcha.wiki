@@ -23,7 +23,7 @@ There is a mandatory set and you may add any default value
 ```
 
 ## Default import packages
-The following packages are necessary for the rezaware platform specific utils to work
+The following packages are necessary for the dongcha platform specific utils to work
 ```
     import os
     import sys
@@ -47,9 +47,9 @@ There are a standard set of required properties that are used across the package
 ## defines the package method name to use in error messages
     _s_fn_id = "__init__"
 
-## declares the working and rezaware directory
+## declares the working and dongcha directory
     self.cwd = os.path.dirname(__file__)
-    self.rezHome = config.get("CWDS","REZAWARE")
+    self.rezHome = config.get("CWDS","DONGCHA")
     self.pckgDir = config.get("CWDS",self.__package__)
     self.appDir = config.get("CWDS",self.__app__)
 
