@@ -1,20 +1,20 @@
 # Introduction
-The app modules follow a strict structure. Developers must follow the structure to ensure coherence across the app as well as the rezaware platform. We describe the know-how for managing app modular entities and functional packages.
+The app modules follow a strict structure. Developers must follow the structure to ensure coherence across the app as well as the dongcha platform. We describe the know-how for managing app modular entities and functional packages.
 
 # App Hierarchy
 
 | app | -- has -- | modules | -- with -- |entities | -- that have -- | packages | -- performing -- |functions |
 
-App [rezaware (base), mining, wrangler, visuals] |<br>
+App [dongcha (base), mining, wrangler, visuals] |<br>
 ------ Modules |<br>
 ------------ Entities |<br>
 ------------------ Packages |<br>
 ----------------------------- Functional [classes]:<br>
 
 ## Structure 
-An entity folder embedded inside the app/modules folder holds a set of functional packages specific to that entity. For example, ``` wrangler/modules/ota/scraper ``` defines the _Online-Travel-Agency_ (OTA) related functionality for housing classes (or packages) of _scraper_ functions for scraping OTA website data. Central to configuring a particular app's environment variables is the ___app.cfg___ file and the ___rezaware.py___ class.
+An entity folder embedded inside the app/modules folder holds a set of functional packages specific to that entity. For example, ``` wrangler/modules/ota/scraper ``` defines the _Online-Travel-Agency_ (OTA) related functionality for housing classes (or packages) of _scraper_ functions for scraping OTA website data. Central to configuring a particular app's environment variables is the ___app.cfg___ file and the ___dongcha.py___ class.
 
-## REZAWARE.PY
+## DONGCHA.PY
 The class contains the main methods:
 1. Setting up the app.ini for the functional packages
 1. reading and writing the configuration data
@@ -40,10 +40,10 @@ entity_Y = function_Y1
 Set the default data storage mode; i.e. local or cloud file system. Furthermore, specifies
 the root directory, which is also used to define the AWS Bucket name.
 ```
-#   e.g., mode = AWS-S3-BUCKET & root = rezaware-wrangler-source-code (bucket name)
-#   e.g., mode = LOCAL-FS & root = rezaware (directory name rezaware app is in)
+#   e.g., mode = AWS-S3-BUCKET & root = dongcha-wrangler-source-code (bucket name)
+#   e.g., mode = LOCAL-FS & root = dongcha (directory name dongcha app is in)
 mode = local-fs
-root = rezaware
+root = dongcha
 ```
 
 #### [HOSTS]
