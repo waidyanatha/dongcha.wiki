@@ -1,4 +1,4 @@
-``` from rezaware.etl.loader import sparkFile ```
+``` from dongcha.etl.loader import sparkFile ```
 
 # Introduction
 The abstraction allows for seamlessly reading and writing unstructured data from:
@@ -6,12 +6,12 @@ The abstraction allows for seamlessly reading and writing unstructured data from
 * cloud storage such as AWS S3 Buckets, Google GCP, Azure blog storage
 * Other remote NTFS, FAT32, etc type hard drives
 
-One must define the storage mode (e.g., 'LOCAL-FS', 'AWS-S3-Bucket') the root path or name (e.g. AWS S3 Bucket Name or absolute path to the main rezaware folder: /home/username/rezaware/). Thereafter, data can be retrieved from any relative folder path (or AWS S3 Key) that is converted into a desired data type (e.g. DICT, TEXT, PANDAS, and so on). 
+One must define the storage mode (e.g., 'LOCAL-FS', 'AWS-S3-Bucket') the root path or name (e.g. AWS S3 Bucket Name or absolute path to the main dongcha folder: /home/username/dongcha/). Thereafter, data can be retrieved from any relative folder path (or AWS S3 Key) that is converted into a desired data type (e.g. DICT, TEXT, PANDAS, and so on). 
  
 # How to use it
 ## Instantiate
 ```
-    from rezaware.modules.etl.loader import sparkFile as file
+    from dongcha.modules.etl.loader import sparkFile as file
     clsFile = file.dataWorkloads(
         desc = "optimizing action_type budgets for an ad",
         store_mode='local-fs',
@@ -75,7 +75,7 @@ It is either the root folder in the local-fs, bucket-name in AWS S3 and GCS.
 
 ```
         # Set the store root
-        clsRW.storeRoot = "/home/USER/workspace/rezaware"
+        clsRW.storeRoot = "/home/USER/workspace/dongcha"
         #
         # OR for AWS Bucket
         clsRW.storeRoot = "MY-BUCKET-NAME"
