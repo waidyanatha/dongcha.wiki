@@ -14,10 +14,10 @@ It is an Object Relational Mapping (ORM) designed to manage data and model pipel
 * _Prescriptive_ - what might be done?
 * _Cognitive_ - what is the behavior?
 
-The Ars tools and processes will support an organization to mature from [descriptive to cognitive analytics](https://swifterm.com/the-difference-between-descriptive-diagnostic-predictive-and-cognitive-analytics/). For such data being the key ingredient, the Ars core components offer:
-1. _Wrangler_ - for processing data extract, transform, and load automated pipelines
-1. _Mining_ - Artificial Intelligence (AI) and Machine Learning (ML) analytical methods
-1. _Visuals_ - interactive dashboards with visual analytics for Business Intelligence (BI)
+Dòngchá will support an organization to mature from [descriptive to cognitive analytics](https://swifterm.com/the-difference-between-descriptive-diagnostic-predictive-and-cognitive-analytics/). For such data being the key ingredient, the Ars core components offer:
+1. _Wrangler_ - ETL pipelines
+1. _Mining_ - Statistical. Artificial Intelligence (AI), and Machine Learning (ML) modelling
+1. _Visuals_ - warehouses and interactive dashboards with visual analytics for Business Intelligence (BI)
 
 Each of them is an independent component with a set of domain and sector-specific modules and common utility libraries. Additionally, each core component offers a set of notebooks with sample_data to understand the functions and pipelines offered through them. 
 
