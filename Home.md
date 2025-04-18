@@ -2,6 +2,7 @@
 
 <img align="left" src="https://github.com/waidyanatha/dongcha/blob/main/img/dongcha_logo_circle.png" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="150" height="150" />
    洞察 (Dòngchá): 洞 (dòng) – meaning "deep" or "penetrating" and 察 (chá) – meaning "to observe" or "to examine". Together, 洞察 (dòngchá) conveys the idea of keen observation is a catalyst to the skillful application of intellectual or analytical abilities (the 'art') to gain deeper understanding or perception (the 'craft') in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
+
 * Critical thinking and problem-solving
 * Data analysis and interpretation
 * Conceptual modeling and simulation
