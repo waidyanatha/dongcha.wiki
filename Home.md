@@ -1,6 +1,6 @@
 # Dòngchá: insights orchestration platform
 
-![Dongcha Logo](https://github.com/waidyanatha/dongcha/blob/main/img/dongcha_logo_circle.png | width=50)   洞察 (Dòngchá): 洞 (dòng) – meaning "deep" or "penetrating" and 察 (chá) – meaning "to observe" or "to examine". Together, 洞察 (dòngchá) conveys the idea of keen observation is a catalyst to the skillful application of intellectual or analytical abilities (the 'art') to gain deeper understanding or perception (the 'craft') in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
+![Dongcha Logo](https://github.com/waidyanatha/dongcha/blob/main/img/dongcha_logo_circle.png =100x100)   洞察 (Dòngchá): 洞 (dòng) – meaning "deep" or "penetrating" and 察 (chá) – meaning "to observe" or "to examine". Together, 洞察 (dòngchá) conveys the idea of keen observation is a catalyst to the skillful application of intellectual or analytical abilities (the 'art') to gain deeper understanding or perception (the 'craft') in various fields for greater [situational awareness](https://en.wikipedia.org/wiki/Situation_awareness), such as:
 * Critical thinking and problem-solving
 * Data analysis and interpretation
 * Conceptual modeling and simulation
