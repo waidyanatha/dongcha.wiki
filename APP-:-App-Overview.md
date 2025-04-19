@@ -1,10 +1,12 @@
 # Dongcha APPs
 
-Apps are components of the [data as a product architecture](https://www.datamesh-architecture.com/data-product-canvas). There are three key apps that can be implemented to generate data science software services; namely,:
+If you already followed the READM.MD you would realize that three new folders: wrangler, mining, and visuals, that we call __apps__. Apps are the 3 key components of the [data as a product architecture](https://www.datamesh-architecture.com/data-product-canvas). The the data elements, the models, decision support tools, and so on are all considered as data products.
 
-1. Wrangler - the leading ETL facilitator for retrieving, transforming, and extending archived data for analytics
-1. Mining - applies the AI/ML models on the curated data for generating warehouses
-1. Visualization - analytic tools and objects for visualizing the warehouse data 
+1. __Wrangler__ - is your ETL facilitators for curating and archiving the domain datasets 
+1. __Mining__ - manages the AI/ML models that work on the curated data for sensemaking
+1. __Visuals__ - offer warehouses of read-optimized and standardized data units for decision support
+
+The apps can, independently, serve as monolithic dockerized microservices extended through APIs. 
 
 ### Additionally there are the:
 * INSTALLER - that house the setup scripts
