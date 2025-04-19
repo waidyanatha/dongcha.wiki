@@ -8,6 +8,8 @@
 * Conceptual modeling and simulation
 * Argumentation and persuasion
 
+[Installation instruction](https://github.com/waidyanatha/dongcha/blob/main/README.md)
+
 It is an Object Relational Mapping (ORM) designed to manage data and model pipelines. Builds on the principles of perceiving the data, and comprehending the information to make sense for projecting the future status (decisions and actions). The platform builds on Apache Spark and Python integrating with **vector, sql, nosql, and storage** (cloud/on-premise) environments. Essentially a platform for serving enterprise AI/ML and augmented BI full-stack solutions.
 
 * _Descriptive_ - what is happening?
