@@ -1,1 +1,1 @@
-_dongcha abstract BI augmented AI/ML entity framework © 2024 by[ Nuwan Waidyanatha ](https://www.linkedin.com/in/waidyanatha/)is licensed under Creative Commons Attribution 4.0 International_
+_dongcha abstract BI augmented AI/ML entity framework © 2026 by[ Nuwan Waidyanatha ](https://www.linkedin.com/in/waidyanatha/)is licensed under Creative Commons Attribution 4.0 International_
